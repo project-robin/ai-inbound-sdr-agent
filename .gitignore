@@ -26,11 +26,8 @@ frontend/out/
 frontend/.vercel/
 frontend/.env*.local
 
-# Brag / HyperFrames heavy scratch artifacts
-brag-output/demo-clips/raw/
-brag-output/composition/.hyperframes/
-brag-output/snapshots/
-brag-output/ui-qa/
+# Internal video production / scratch artifacts
+brag-output/
 
 # OS
 .DS_Store

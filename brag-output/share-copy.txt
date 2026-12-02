@@ -1,3 +1,0 @@
-15 minutes of manual SDR research -> 9.67 seconds, zero hallucinations.
-EdgeScale Inbound SDR qualifies leads with Nace.AI Drex System One, drafts cited briefs with Gemini 3.5 Flash-Lite, verifies every claim verbatim, and routes approvals to Slack + HubSpot.
-96.7% routing accuracy on 30 leads. 100% adversarial hallucination catch rate. $0.00042/lead.

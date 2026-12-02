@@ -1,21 +1,21 @@
 flowchart TD
-    A["Inbound Demo / HubSpot Form Webhook<br/>POST /api/v1/webhooks/inbound"] --> B["Idempotency Check<br/>(60m SHA-256 Window)"]
-    B --> C{"Edge-Case Guardrails<br/>Pre-LLM"}
-    C -->|Competitor Domain| D["Block & Log<br/>No LLM Spend"]
-    C -->|Existing Customer L2A| E["Route to CSM<br/>Suppress Sales Draft"]
-    C -->|"@gmail.com / .edu"| F{"Nace.AI Drex System-1<br/>High-Intent Override?"}
-    F -->|"noul < 0.80"| G["Disqualify Personal"]
-    F -->|"noul >= 0.80"| H["Flag Override & Continue"]
-    C -->|Valid Corporate Domain| I["Resilient Scraper Waterfall<br/>(<8s Timeout Budget)<br/>Firecrawl -> Jina -> httpx/BS4"]
+    A["Inbound Demo / Form Webhook<br/>POST /api/v1/webhooks/inbound"] --> B["Idempotency Check<br/>(60-Minute SHA-256 Window)"]
+    B --> C{"Pre-AI Guardrails"}
+    C -->|Competitor Domain| D["Block & Log<br/>Zero AI Cost"]
+    C -->|Existing Customer L2A| E["Route to CSM<br/>Stop Sales Draft"]
+    C -->|"@gmail.com / .edu"| F{"Calibrated Classifier<br/>High-Intent Override?"}
+    F -->|"Score < 0.80"| G["Disqualify Personal"]
+    F -->|"Score >= 0.80"| H["Flag Override & Continue"]
+    C -->|Corporate Domain| I["Scraper Waterfall<br/>(8.0s Hard Timeout)"]
     H --> I
-    I --> J["Nace.AI Drex System-1<br/>Calibrated ICP Tiering & Signals"]
-    J --> K["Gemini 3.5 Flash-Lite<br/>Strict Pydantic Cited Draft"]
-    K --> L["2-Layer Citation Verifier<br/>L1: Verbatim Substring + URL<br/>L2: Drex Entailment (noul >= 0.80)"]
-    L -->|Unverified Claims| M["Strip Claim & Trigger Safe Fallback"]
-    L -->|Verified| N["CRM L2A & AE Round-Robin<br/>(HubSpot / Salesforce / Sandbox)"]
+    I --> J["Calibrated Scoring Classifier<br/>ICP Tier & Intent Signals"]
+    J --> K["Structured-Output Drafter<br/>Strict JSON Brief & Email"]
+    K --> L["2-Layer Citation Verifier<br/>L1: Exact URL & Quote Check<br/>L2: Entailment Check (>= 0.80)"]
+    L -->|Unverified Claim| M["Remove Claim & Use Safe Fallback"]
+    L -->|Verified| N["CRM Match & AE Round-Robin<br/>(HubSpot / Salesforce / Sandbox)"]
     M --> N
-    N --> O["Slack Block Kit HITL<br/>(Socket Mode + HTTP Webhook)"]
-    O --> P{"Human-in-the-Loop Action"}
-    P -->|Approve & Send| Q["Resend Email API<br/>(EMAIL_SANDBOX_OVERRIDE) + CRM Note"]
-    P -->|Edit Draft| R["Update Draft & Re-queue"]
+    N --> O["Slack Block Kit Approval<br/>(Socket Mode / HTTP Webhook)"]
+    O --> P{"Human Decision"}
+    P -->|Approve and Send| Q["Send Email + Log CRM Note"]
+    P -->|Edit Draft| R["Save Edit & Re-queue"]
     P -->|Route to AE / Disqualify| S["Update Status in Postgres"]
