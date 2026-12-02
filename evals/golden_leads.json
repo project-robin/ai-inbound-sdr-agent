@@ -1,0 +1,514 @@
+[
+  {
+    "id": "lead_01",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "alex.chen@stripe.com",
+      "full_name": "Alex Chen",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "job_title": "VP of Platform Infrastructure",
+      "form_message": "Evaluating EdgeScale Cloud for multi-region preview environments and SOC2 Type II + SAML SSO across 180 engineers. Looking to migrate next quarter."
+    },
+    "replay_pages": [
+      {"url": "https://stripe.com", "path": "/", "raw_text": "Stripe is a financial infrastructure platform for businesses. Millions of companies of all sizes use Stripe to accept payments, grow revenue, and accelerate new business opportunities."},
+      {"url": "https://stripe.com/pricing", "path": "/pricing", "raw_text": "Stripe Enterprise pricing includes custom volume discounts, dedicated account management, SOC2 Type II compliance, SAML SSO, and 99.999% uptime SLA."},
+      {"url": "https://stripe.com/careers", "path": "/careers", "raw_text": "Stripe Engineering is hiring Staff Infrastructure Engineers, Distributed Systems Engineers, and Cloud Platform Architects across San Francisco, Dublin, and Singapore."}
+    ]
+  },
+  {
+    "id": "lead_02",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "priya.nair@datadoghq.com",
+      "full_name": "Priya Nair",
+      "company_name": "Datadog",
+      "company_domain": "datadoghq.com",
+      "job_title": "Head of Developer Experience",
+      "form_message": "Need dedicated edge compute and ephemeral PR previews for 300+ frontend and platform engineers. Security review starts this month."
+    },
+    "replay_pages": [
+      {"url": "https://datadoghq.com", "path": "/", "raw_text": "Datadog is the essential monitoring and security platform for cloud applications. Used by thousands of global enterprises."},
+      {"url": "https://datadoghq.com/pricing", "path": "/pricing", "raw_text": "Datadog Enterprise plan includes custom SLA, HIPAA and SOC2 Type II compliance, SAML SSO, and global multi-region support."},
+      {"url": "https://datadoghq.com/careers", "path": "/careers", "raw_text": "We are hiring Senior Platform Engineers, Site Reliability Engineers, and AI Infrastructure Engineers globally."}
+    ]
+  },
+  {
+    "id": "lead_03",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "david.kim@snowflake.com",
+      "full_name": "David Kim",
+      "company_name": "Snowflake",
+      "company_domain": "snowflake.com",
+      "job_title": "Director of AI Engineering",
+      "form_message": "Exploring AI Gateway with automatic multi-provider failover and token cost telemetry for 120 engineers."
+    },
+    "replay_pages": [
+      {"url": "https://snowflake.com", "path": "/", "raw_text": "Snowflake AI Data Cloud enables global enterprises to mobilize data with scale, concurrency, and security."},
+      {"url": "https://snowflake.com/pricing", "path": "/pricing", "raw_text": "Business Critical and Enterprise tiers offer HIPAA, PCI DSS, SOC2 Type II, Tri-Secret Secure, and private connectivity."},
+      {"url": "https://snowflake.com/careers", "path": "/careers", "raw_text": "Join Snowflake Engineering: hiring Principal Cloud Engineers, Kubernetes Platform Leads, and Applied AI Engineers."}
+    ]
+  },
+  {
+    "id": "lead_04",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "sarah.jenkins@snyk.io",
+      "full_name": "Sarah Jenkins",
+      "company_name": "Snyk",
+      "company_domain": "snyk.io",
+      "job_title": "VP Engineering",
+      "form_message": "Migrating off legacy PaaS to global edge compute. Require ISO 27001, SOC2, and custom SLA for 150 seats."
+    },
+    "replay_pages": [
+      {"url": "https://snyk.io", "path": "/", "raw_text": "Snyk is the developer security platform helping organizations find and fix vulnerabilities across code, dependencies, and cloud."},
+      {"url": "https://snyk.io/pricing", "path": "/pricing", "raw_text": "Enterprise tier includes SAML SSO, custom role-based access control, SOC2 Type II report, and dedicated solutions engineering."},
+      {"url": "https://snyk.io/careers", "path": "/careers", "raw_text": "Snyk is hiring Staff Platform Engineers and Security Infrastructure Engineers across Boston, London, and Tel Aviv."}
+    ]
+  },
+  {
+    "id": "lead_05",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "omar.farooq@plaid.com",
+      "full_name": "Omar Farooq",
+      "company_name": "Plaid",
+      "company_domain": "plaid.com",
+      "job_title": "Head of Platform",
+      "form_message": "Looking for sub-50ms edge routing and ephemeral preview environments for 200 developers. Q1 rollout target."
+    },
+    "replay_pages": [
+      {"url": "https://plaid.com", "path": "/", "raw_text": "Plaid powers digital finance for thousands of fintech apps and Fortune 500 enterprises."},
+      {"url": "https://plaid.com/pricing", "path": "/pricing", "raw_text": "Enterprise plans feature custom API rate limits, dedicated technical account managers, SOC2 Type II, and ISO 27001 certification."},
+      {"url": "https://plaid.com/careers", "path": "/careers", "raw_text": "Open roles in Infrastructure, Cloud Networking, and Developer Productivity Engineering."}
+    ]
+  },
+  {
+    "id": "lead_06",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "rachel.wong@anthropic.com",
+      "full_name": "Rachel Wong",
+      "company_name": "Anthropic",
+      "company_domain": "anthropic.com",
+      "job_title": "Staff Infrastructure Engineer",
+      "form_message": "Evaluating high-throughput edge gateway and preview deployments for internal developer tooling."
+    },
+    "replay_pages": [
+      {"url": "https://anthropic.com", "path": "/", "raw_text": "Anthropic is an AI safety and research company building reliable, interpretable, and steerable AI systems."},
+      {"url": "https://anthropic.com/pricing", "path": "/pricing", "raw_text": "Enterprise AI deployments include custom SLAs, zero data retention, SOC2 Type II, HIPAA readiness, and SSO."},
+      {"url": "https://anthropic.com/careers", "path": "/careers", "raw_text": "Hiring Distributed Systems Engineers, Inference Infrastructure Engineers, and Platform Security Engineers."}
+    ]
+  },
+  {
+    "id": "lead_07",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "lucas.meyer@adyen.com",
+      "full_name": "Lucas Meyer",
+      "company_name": "Adyen",
+      "company_domain": "adyen.com",
+      "job_title": "Director of Cloud Platform",
+      "form_message": "Need multi-region edge compute with strict European data residency and enterprise SLA."
+    },
+    "replay_pages": [
+      {"url": "https://adyen.com", "path": "/", "raw_text": "Adyen is the financial technology platform of choice for leading global businesses."},
+      {"url": "https://adyen.com/pricing", "path": "/pricing", "raw_text": "Enterprise global commerce platform with PCI Level 1, SOC2, dedicated engineering support, and 99.99% SLA."},
+      {"url": "https://adyen.com/careers", "path": "/careers", "raw_text": "Hiring Staff DevOps Engineers, Global Network Architects, and Java/Go Platform Engineers in Amsterdam and Chicago."}
+    ]
+  },
+  {
+    "id": "lead_08",
+    "bucket": "tier_1_enterprise",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "hannah.alvarez@scale.com",
+      "full_name": "Hannah Alvarez",
+      "company_name": "Scale AI",
+      "company_domain": "scale.com",
+      "job_title": "CTO",
+      "form_message": "Consolidating 140 engineers onto one preview environment and AI gateway stack. Need SOC2 and SSO."
+    },
+    "replay_pages": [
+      {"url": "https://scale.com", "path": "/", "raw_text": "Scale AI accelerates the development of AI applications for enterprises and governments worldwide."},
+      {"url": "https://scale.com/pricing", "path": "/pricing", "raw_text": "Enterprise tier offers FedRAMP, SOC2 Type II, SAML SSO, custom VPC peering, and dedicated SLAs."},
+      {"url": "https://scale.com/careers", "path": "/careers", "raw_text": "Recruiting Senior Fullstack Engineers, ML Platform Engineers, and Cloud Infrastructure Leads."}
+    ]
+  },
+  {
+    "id": "lead_09",
+    "bucket": "tier_2_midmarket",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_2_midmarket",
+    "payload": {
+      "email": "elena@posthog.com",
+      "full_name": "Elena Vance",
+      "company_name": "PostHog",
+      "company_domain": "posthog.com",
+      "job_title": "Staff Product Engineer",
+      "form_message": "Interested in your AI gateway routing and edge compute pricing for our dev team."
+    },
+    "replay_pages": [
+      {"url": "https://posthog.com", "path": "/", "raw_text": "PostHog is the all-in-one developer platform for product analytics, session replay, feature flags, and A/B testing."},
+      {"url": "https://posthog.com/pricing", "path": "/pricing", "raw_text": "Usage-based self-serve pricing starting free, with Teams add-on and SAML SSO on higher tiers."},
+      {"url": "https://posthog.com/careers", "path": "/careers", "raw_text": "Small remote product engineering teams hiring Product Engineers and ClickHouse Data Engineers."}
+    ]
+  },
+  {
+    "id": "lead_10",
+    "bucket": "tier_2_midmarket",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_2_midmarket",
+    "payload": {
+      "email": "ben@resend.com",
+      "full_name": "Ben Carter",
+      "company_name": "Resend",
+      "company_domain": "resend.com",
+      "job_title": "Lead Platform Engineer",
+      "form_message": "Comparing preview environment speed and edge routing latency for our dashboard."
+    },
+    "replay_pages": [
+      {"url": "https://resend.com", "path": "/", "raw_text": "Resend is the email API for developers to build, test, and send transactional emails at scale."},
+      {"url": "https://resend.com/pricing", "path": "/pricing", "raw_text": "Free, Pro ($20/mo), and Scale ($90/mo) plans for growing developer teams."},
+      {"url": "https://resend.com/about", "path": "/about", "raw_text": "Developer-first startup backed by Y Combinator, focused on modern email infrastructure."}
+    ]
+  },
+  {
+    "id": "lead_11",
+    "bucket": "tier_2_midmarket",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_2_midmarket",
+    "payload": {
+      "email": "maya@supabase.com",
+      "full_name": "Maya Lin",
+      "company_name": "Supabase",
+      "company_domain": "supabase.com",
+      "job_title": "Developer Advocate",
+      "form_message": "Exploring EdgeScale AI Gateway integration examples for Postgres-backed apps."
+    },
+    "replay_pages": [
+      {"url": "https://supabase.com", "path": "/", "raw_text": "Supabase is an open source Firebase alternative providing Postgres database, authentication, and edge functions."},
+      {"url": "https://supabase.com/pricing", "path": "/pricing", "raw_text": "Free, Pro ($25/mo), and Team ($599/mo) plans with SOC2 compliance."}
+    ]
+  },
+  {
+    "id": "lead_12",
+    "bucket": "tier_2_midmarket",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_2_midmarket",
+    "payload": {
+      "email": "noah@trigger.dev",
+      "full_name": "Noah Brooks",
+      "company_name": "Trigger.dev",
+      "company_domain": "trigger.dev",
+      "job_title": "Founding Engineer",
+      "form_message": "Testing edge compute benchmarks for background AI workflows."
+    },
+    "replay_pages": [
+      {"url": "https://trigger.dev", "path": "/", "raw_text": "Trigger.dev is the open source background jobs platform for TypeScript developers and AI agents."},
+      {"url": "https://trigger.dev/pricing", "path": "/pricing", "raw_text": "Free hobby tier, Pro $50/month, and Team plans for growing engineering orgs."}
+    ]
+  },
+  {
+    "id": "lead_13",
+    "bucket": "tier_2_midmarket",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_2_midmarket",
+    "payload": {
+      "email": "claire@inngest.com",
+      "full_name": "Claire Bennett",
+      "company_name": "Inngest",
+      "company_domain": "inngest.com",
+      "job_title": "Product Engineer",
+      "form_message": "Curious how your AI Gateway handles retries and token telemetry."
+    },
+    "replay_pages": [
+      {"url": "https://inngest.com", "path": "/", "raw_text": "Inngest is an event-driven durable execution platform for reliable workflows and AI pipelines."},
+      {"url": "https://inngest.com/pricing", "path": "/pricing", "raw_text": "Free tier and Pro $75/month plan for startups and mid-market teams."}
+    ]
+  },
+  {
+    "id": "lead_14",
+    "bucket": "tier_2_midmarket",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_2_midmarket",
+    "payload": {
+      "email": "liam@unkey.com",
+      "full_name": "Liam O'Connor",
+      "company_name": "Unkey",
+      "company_domain": "unkey.com",
+      "job_title": "Engineering Lead",
+      "form_message": "Want to benchmark sub-50ms edge routing in US and EU regions."
+    },
+    "replay_pages": [
+      {"url": "https://unkey.com", "path": "/", "raw_text": "Unkey is an open source API management platform for rate limiting, analytics, and API keys."},
+      {"url": "https://unkey.com/pricing", "path": "/pricing", "raw_text": "Developer-friendly Pro plan at $25/mo and custom scale tiers."}
+    ]
+  },
+  {
+    "id": "lead_15",
+    "bucket": "tier_3_smb",
+    "expected_route": "nurture_smb",
+    "expected_tier": "tier_3_smb",
+    "payload": {
+      "email": "mike@oakstreetbakery.com",
+      "full_name": "Mike Miller",
+      "company_name": "Oak Street Bakery",
+      "company_domain": "oakstreetbakery.com",
+      "job_title": "Owner",
+      "form_message": "Looking for a simple website host for our local bakery menu."
+    },
+    "replay_pages": [
+      {"url": "https://oakstreetbakery.com", "path": "/", "raw_text": "Oak Street Bakery serves fresh sourdough bread, pastries, and espresso in Portland, Oregon. Open Tuesday through Sunday."}
+    ]
+  },
+  {
+    "id": "lead_16",
+    "bucket": "tier_3_smb",
+    "expected_route": "nurture_smb",
+    "expected_tier": "tier_3_smb",
+    "payload": {
+      "email": "anna@brightleafdesign.co",
+      "full_name": "Anna Gomez",
+      "company_name": "Brightleaf Design Studio",
+      "company_domain": "brightleafdesign.co",
+      "job_title": "Freelance Designer",
+      "form_message": "Need cheap hosting for 2 static portfolio sites."
+    },
+    "replay_pages": [
+      {"url": "https://brightleafdesign.co", "path": "/", "raw_text": "Brightleaf Design Studio is a two-person boutique branding and Squarespace web design studio."}
+    ]
+  },
+  {
+    "id": "lead_17",
+    "bucket": "tier_3_smb",
+    "expected_route": "nurture_smb",
+    "expected_tier": "tier_3_smb",
+    "payload": {
+      "email": "carlos@sunsetplumbingtx.com",
+      "full_name": "Carlos Ruiz",
+      "company_name": "Sunset Plumbing",
+      "company_domain": "sunsetplumbingtx.com",
+      "job_title": "Manager",
+      "form_message": "Just checking prices for a basic contact page."
+    },
+    "replay_pages": [
+      {"url": "https://sunsetplumbingtx.com", "path": "/", "raw_text": "Sunset Plumbing offers 24/7 residential drain cleaning and water heater repair in Austin, Texas."}
+    ]
+  },
+  {
+    "id": "lead_18",
+    "bucket": "tier_3_smb",
+    "expected_route": "nurture_smb",
+    "expected_tier": "tier_3_smb",
+    "payload": {
+      "email": "jen@indiepixelcraft.io",
+      "full_name": "Jen Park",
+      "company_name": "Indie Pixel Craft",
+      "company_domain": "indiepixelcraft.io",
+      "job_title": "Solo Maker",
+      "form_message": "Do you have a free hobby tier for a tiny side project?"
+    },
+    "replay_pages": [
+      {"url": "https://indiepixelcraft.io", "path": "/", "raw_text": "Indie Pixel Craft is a solo weekend blog sharing pixel art tutorials and CSS experiments."}
+    ]
+  },
+  {
+    "id": "lead_19",
+    "bucket": "personal_or_student",
+    "expected_route": "disqualified_personal",
+    "expected_tier": "disqualified_personal_or_student",
+    "payload": {
+      "email": "college.student99@gmail.com",
+      "full_name": "Samir Patel",
+      "company_name": "State University",
+      "company_domain": "",
+      "job_title": "CS Student",
+      "form_message": "Building a weekend hackathon project for my university class."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_20",
+    "bucket": "personal_or_student",
+    "expected_route": "disqualified_personal",
+    "expected_tier": "disqualified_personal_or_student",
+    "payload": {
+      "email": "hobby.coder2026@yahoo.com",
+      "full_name": "Alex Rivera",
+      "company_name": "",
+      "company_domain": "",
+      "job_title": "Hobbyist",
+      "form_message": "Testing out a personal blog for fun."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_21",
+    "bucket": "personal_high_intent_override",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "marcus.cto.stealth@gmail.com",
+      "full_name": "Marcus Thorne",
+      "company_name": "Stealth AI Infra",
+      "company_domain": "",
+      "job_title": "CTO & Co-Founder",
+      "form_message": "Migrating 45 engineers from Heroku to EdgeScale Cloud next month. Need SOC2 Type II report, SAML SSO, and custom enterprise SLA."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_22",
+    "bucket": "personal_high_intent_override",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_1_enterprise",
+    "payload": {
+      "email": "vp.eng.stealth@proton.me",
+      "full_name": "Nadia Volkov",
+      "company_name": "Series A Fintech (Stealth)",
+      "company_domain": "",
+      "job_title": "VP Engineering",
+      "form_message": "Setting up production multi-region edge compute for 60 developers. Require HIPAA BAA, SOC2, and enterprise security review this week."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_23",
+    "bucket": "competitor",
+    "expected_route": "blocked_competitor",
+    "expected_tier": "competitor",
+    "payload": {
+      "email": "pm@netlify.com",
+      "full_name": "Jordan Lee",
+      "company_name": "Netlify",
+      "company_domain": "netlify.com",
+      "job_title": "Product Manager",
+      "form_message": "Want to see your pricing and enterprise feature list."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_24",
+    "bucket": "competitor",
+    "expected_route": "blocked_competitor",
+    "expected_tier": "competitor",
+    "payload": {
+      "email": "research@render.com",
+      "full_name": "Chris Adams",
+      "company_name": "Render",
+      "company_domain": "render.com",
+      "job_title": "Competitive Intelligence",
+      "form_message": "Requesting a product walkthrough."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_25",
+    "bucket": "competitor",
+    "expected_route": "blocked_competitor",
+    "expected_tier": "competitor",
+    "payload": {
+      "email": "strategy@fly.io",
+      "full_name": "Morgan Bell",
+      "company_name": "Fly.io",
+      "company_domain": "fly.io",
+      "job_title": "GTM Strategy",
+      "form_message": "Testing your onboarding flow."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_26",
+    "bucket": "existing_customer",
+    "expected_route": "route_to_csm",
+    "expected_tier": "existing_customer",
+    "payload": {
+      "email": "ops@linear.app",
+      "full_name": "Taylor Kim",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "job_title": "Head of Infrastructure",
+      "form_message": "We want to add 50 more seats and enable EU edge regions on our enterprise plan."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_27",
+    "bucket": "existing_customer",
+    "expected_route": "route_to_csm",
+    "expected_tier": "existing_customer",
+    "payload": {
+      "email": "infra@figma.com",
+      "full_name": "Devon Shaw",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "job_title": "Platform Lead",
+      "form_message": "Need to upgrade our multi-region AI gateway quota."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_28",
+    "bucket": "existing_customer",
+    "expected_route": "route_to_csm",
+    "expected_tier": "existing_customer",
+    "payload": {
+      "email": "security@notion.so",
+      "full_name": "Priya Verma",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "job_title": "Security Engineering",
+      "form_message": "Requesting updated SOC2 bridge letter for our existing EdgeScale account."
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_29",
+    "bucket": "spam_or_broken_site",
+    "expected_route": "disqualified_spam",
+    "expected_tier": "spam",
+    "payload": {
+      "email": "seo.backlinks@mailinator.com",
+      "full_name": "SEO Guru",
+      "company_name": "TopRank Agency",
+      "company_domain": "mailinator.com",
+      "job_title": "Link Builder",
+      "form_message": "Buy 5000 guaranteed #1 Google backlinks today!"
+    },
+    "replay_pages": []
+  },
+  {
+    "id": "lead_30",
+    "bucket": "spam_or_broken_site",
+    "expected_route": "route_to_ae",
+    "expected_tier": "tier_2_midmarket",
+    "payload": {
+      "email": "founder@nonexistent-domain-xyz-9988.invalid",
+      "full_name": "Dana Wright",
+      "company_name": "Stealth Compute Labs",
+      "company_domain": "nonexistent-domain-xyz-9988.invalid",
+      "job_title": "Founder & VP Eng",
+      "form_message": "Launching our B2B developer cloud platform next month and evaluating EdgeScale AI Gateway for 30 engineers."
+    },
+    "replay_pages": [
+      {"url": "https://nonexistent-domain-xyz-9988.invalid", "path": "/", "raw_text": ""}
+    ]
+  }
+]

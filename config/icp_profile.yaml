@@ -1,0 +1,102 @@
+product:
+  name: "EdgeScale Cloud"
+  tagline: "Zero-config global edge compute, preview environments, and AI gateway for engineering teams"
+  value_props:
+    - "Sub-50ms global edge routing with SOC2 Type II & SAML SSO out of the box"
+    - "Ephemeral preview environments on every PR with zero DevOps maintenance"
+    - "Unified AI Gateway with automatic provider failover and token cost telemetry"
+
+icp:
+  target_industries:
+    - "B2B SaaS"
+    - "Developer Tools"
+    - "AI / ML Infrastructure"
+    - "Fintech"
+    - "Cloud / Enterprise Software"
+  min_employees_tier_1: 100
+  min_employees_tier_2: 25
+  target_personas:
+    - "CTO"
+    - "VP Engineering"
+    - "Head of Platform"
+    - "Staff Infrastructure Engineer"
+    - "Head of AI"
+    - "Director of DevOps"
+  buying_signals:
+    - "Enterprise pricing tier or custom SLA / SOC2 / HIPAA / SAML SSO"
+    - "Active engineering, platform, or infrastructure hiring"
+    - "Migration from legacy PaaS / self-managed Kubernetes / multi-region scale"
+    - "Explicit production workload or security review timeline in form note"
+
+competitor_domains:
+  - "netlify.com"
+  - "render.com"
+  - "fly.io"
+  - "heroku.com"
+  - "railway.app"
+  - "cloudflare.com"
+
+free_email_domains:
+  - "gmail.com"
+  - "yahoo.com"
+  - "hotmail.com"
+  - "outlook.com"
+  - "icloud.com"
+  - "proton.me"
+  - "protonmail.com"
+  - "aol.com"
+  - "live.com"
+
+disposable_domains:
+  - "mailinator.com"
+  - "guerrillamail.com"
+  - "tempmail.com"
+  - "10minutemail.com"
+  - "yopmail.com"
+  - "sharklasers.com"
+
+seed_existing_customers:
+  - domain: "linear.app"
+    account_name: "Linear"
+    csm_name: "Maya Patel"
+    csm_email: "maya@edgescale.dev"
+    plan: "Enterprise Annual"
+  - domain: "figma.com"
+    account_name: "Figma"
+    csm_name: "Maya Patel"
+    csm_email: "maya@edgescale.dev"
+    plan: "Enterprise Multi-Region"
+  - domain: "notion.so"
+    account_name: "Notion"
+    csm_name: "Devon Brooks"
+    csm_email: "devon@edgescale.dev"
+    plan: "Enterprise"
+
+ae_roster:
+  - id: "ae_na_1"
+    name: "Elena Rostova"
+    email: "elena@edgescale.dev"
+    territory: "NA"
+    slack_handle: "@elena"
+  - id: "ae_emea_1"
+    name: "Marcus Vance"
+    email: "marcus@edgescale.dev"
+    territory: "EMEA"
+    slack_handle: "@marcus"
+  - id: "ae_apac_1"
+    name: "Aarav Mehta"
+    email: "aarav@edgescale.dev"
+    territory: "APAC"
+    slack_handle: "@aarav"
+
+banned_email_cliches:
+  - "i hope this email finds you well"
+  - "i hope this finds you well"
+  - "delve"
+  - "game-changer"
+  - "game changer"
+  - "synergy"
+  - "circle back"
+  - "just checking in"
+  - "revolutionize"
+  - "unlock your potential"

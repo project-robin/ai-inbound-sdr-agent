@@ -1,0 +1,291 @@
+{
+  "run_id": "run_8c790b021ad5",
+  "lead_id": "lead_9572d49f8b5b",
+  "idempotency_key": "e2e_stripe_1796233677",
+  "idempotent_replay": false,
+  "created_at": "2026-12-02T17:48:06.943866Z",
+  "lead": {
+    "email": "alex.chen@stripe.com",
+    "full_name": "Alex Chen",
+    "company_name": "Stripe",
+    "company_domain": "stripe.com",
+    "job_title": "VP of Platform Infrastructure",
+    "form_message": "Evaluating EdgeScale Cloud for multi-region preview environments and SOC2 Type II + SAML SSO across 180 engineers.",
+    "source": "web_form",
+    "idempotency_key": "e2e_stripe_1796233677",
+    "replay_pages": null
+  },
+  "email_domain": "stripe.com",
+  "company_domain": "stripe.com",
+  "route_decision": "route_to_ae",
+  "icp_tier": "tier_1_enterprise",
+  "guardrail_reason": "",
+  "personal_email_override": false,
+  "research": {
+    "domain": "stripe.com",
+    "reachable": true,
+    "pages": [
+      {
+        "url": "https://stripe.com",
+        "path": "/",
+        "provider_used": "firecrawl",
+        "http_status": 200,
+        "latency_ms": 1643.4,
+        "raw_text": "Global GDP running on Stripe:1.75958732%\n\n# _Financial infrastructure to grow your revenue._ Accept payments, handle business banking,1 and implement custom revenue models\u2014from your first transaction to your billionth.\n\n# _Financial infrastructure to grow your revenue._ Accept payments, handle business banking,1 and implement custom revenue models\u2014from your first transaction to your billionth.\n\n[Get started](https://dashboard.stripe.com/register) [Sign up with Google](https://dashboard.stripe.com/login/oauth/google/init)\n\n![](https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/wave-fallback-desktop-1x.fba6fa88.webp)\n\n## Flexible solutions for every business model.\n\nGrow your business with a comprehensive set of payments and financial tools\u2060\u2014\u2060designed to work individually or together.\n\nGrow your business with the most comprehensive set of payments and financial tools.\n\n### Accept and optimize payments globally\u2014online, in person, and through agents\n\n![](https://images.stripeassets.com/fzn2n1nzq965/1Vf8oT9Fm6dEwpnEx5PgK1/055956f38d7fd8b0cc7419692ef29778/bento-terminal.png?w=308&q=90)\n\nPay Roastery\n\nCartsy bezahlen\n\nShowflix \u306b\u652f\u6255\u3046\n\nPay Roastery\n\n$5.46\n\n\u20ac26.89\n\n\u00a55,000\n\n$5.46\n\nTap, insert, or swipe to pay\n\nZum Bezahlen Karte auflegen, einf\u00fchren oder durchziehen\n\n\u30bf\u30c3\u30d7\u3001\u633f\u5165\u3001\u307e\u305f\u306f\u30b9\u30ef\u30a4\u30d7\u3057\u3066\u652f\u6255\u3046\n\nTap, insert, or swipe to pay\n\nMocha Latte\n\n$5.50\n\nLoyalty (10% off)\n\n-$0.55\n\nTax\n\n$0.51\n\nTotal\n\n$5.46\n\nDeluxe-Hemd\n\n\u20ac22.60\n\nVAT\n\n\u20ac4.29\n\nSumme\n\n\u20ac26.89\n\n\u30ae\u30d5\u30c8\u30ab\u30fc\u30c9\n\n\u00a55,000\n\n\u5408\u8a08\n\n\u00a55,000\n\nMocha Latte\n\n$5.50\n\nLoyalty (10% off)\n\n-$0.55\n\nTax\n\n$0.51\n\nTotal\n\n$5.46\n\nContinue\n\nWeiter\n\n\u7d9a\u884c\n\nContinue\n\nroastery.com/checkout\n\ncartsy.com/checkout\n\nshowflixapp.com/checkout\n\nroastery.com/checkout\n\nEmail\n\nE-Mail\n\n\u30e1\u30fc\u30eb\u30a2\u30c9\u30ec\u30b9\n\nEmail\n\njane.diaz@stripe.com\n\ndamian.michelfelder@example.com\n\ntaro.yamada@example.com\n\njane.diaz@stripe.com\n\nor\n\noder\n\n\u307e\u305f\u306f\n\nor\n\nPayment method\n\nZahlungsmethode\n\n\u652f\u6255\u3044\u65b9\u6cd5\n\nPayment method\n\nCard\n\nKarte\n\n\u30ab\u30fc\u30c9\n\nCard\n\n\u30ab\u30fc\u30c9\u756a\u53f7\n\n\u6709\u52b9\u671f\u9650\n\n\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3\u30b3\u30fc\u30c9\n\nKlarna\n\nZahlen Sie jetzt oder in 4 zinsfreien Raten zu je \u20ac50.28.\n\nAffirm\n\nPay now or in 4 interest-free payments of $40.73.\n\nCash App\n\nCrypto\n\nPayPay\n\nFamilyMart\n\nRechnung\n\nUS bank account\n\nContinue\n\nWeiter\n\n\u7d9a\u884c\n\nContinue\n\nOrder summary\n\nZusammenfassung der Bestellung\n\n\u6ce8\u6587\u6982\u8981\n\nOrder summary\n\n![](https://images.stripeassets.com/fzn2n1nzq965/6BTjJGdjfGVA8brPwj7p3M/fcf084ff85142366e118fe85ee78b632/payments-electric-kettle.jpg?w=80&q=90)\n\nElectric Kettle with Temperature Control\n\n$150.00\n\n![](https://images.stripeassets.com/fzn2n1nzq965/5Dr3Oc550drIrxyzzXgFbq/f6e4fb0b8b4b40d73e94fdf7c9bc7028/payments-hoodie.jpg?w=80&q=90)\n\nUnverzichtbarer Hoodie\n\nMarineblau\n\nMittel\n\n\u20ac41.70\n\n![](https://images.stripeassets.com/fzn2n1nzq965/1UE1lPgwbfQRH586XfTWKM/f90bfc79f87b3e60a4189cc0f5a03228/showflix-streaming.jpg?w=80&q=90)\n\n\u30b9\u30c8\u30ea\u30fc\u30df\u30f3\u30b0\u6708\u6b21\u30b5\u30d6\u30b9\u30af\u30ea\u30d7\u30b7\u30e7\u30f3\n\n\u00a51,886\n\n![](https://images.stripeassets.com/fzn2n1nzq965/6BTjJGdjfGVA8brPwj7p3M/fcf084ff85142366e118fe85ee78b632/payments-electric-kettle.jpg?w=80&q=90)\n\nElectric Kettle with Temperature Control\n\n$150.00\n\nSubtotal\n\nZwischensumme\n\n\u5c0f\u8a08\n\nSubtotal\n\n$150.00\n\n\u20ac41.70\n\n\u00a51,886\n\n$150.00\n\nTax\n\nVAT\n\nJCT\n\nTax\n\n$15.38\n\n\u20ac7.92\n\n\u00a5189.00\n\n$15.38\n\nShipping\n\nVersand\n\n\u6d88\u8cbb\u7a0e\n\nShipping\n\nFree\n\nTotal\n\nSumme\n\n\u5408\u8a08\n\nTotal\n\n$165.38\n\n\u20ac49.62\n\n\u00a52,075.00\n\n$165.38\n\n![](https://images.stripeassets.com/fzn2n1nzq965/vYmk6v8n7oDAwbDpwhjV6/846f9b3e214549b8f14e2b8c8cfe9343/payment-bento-background.jpg?w=860&q=80)![](https://images.stripeassets.com/fzn2n1nzq965/m9HBEK464p46FeNIhs2PV/f5054a93c8a0a6aabdd1c47675d610ae/wave_crop.jpg?w=296&q=80)\n\n### Enable any billing model\n\nPro Plan\n\nBilled monthly\n\nTokens\n\n$0.01 per 1,000 units\n\nUsage meter\n\nTokens used in the last 30 days\n\n2,010,569,010\n\n### Stop fraud without stopping growth\n\nCardholder informationJane DiazJane\n\nCard number4242 4242 4242 4242\n\nDate03/28\n\nCVC760\n\nPayment analysis\n\nCard testing...Transaction fraud...Bot abuse...Risk profile complete0%\n\nFraudulent disputeHigh risk -98\n\nBot abuseLow risk -24\n\n### Create a card issuing program\n\n![](https://images.stripeassets.com/fzn2n1nzq965/1zneiFjZyS8cGQvki2cGqz/35294f1866720bec6d80fb2532270258/card-placeholder_2x.png?w=447&q=90)\n\n### Access borderless money movement with stablecoins and crypto\n\n![](https://images.stripeassets.com/fzn2n1nzq965/7dwxc06fkzWOmlwBs9GezW/667c1af2d03a023fc61ea4cec995204d/money-movement-fallback_2x.png?w=447&q=90)\n\n### Embed payments in your platform\n\nJackson Hot Yoga\n\nOrder Summary\n\n5 class pass\n\nA$80.00\n\nPromotionssave 10%\n\nA$8.00\n\nTotal\n\nA$72.00\n\nCard\n\nAffirm\n\nPay A$72.00\n\nThank you!\n\nYour payment was successful.\n\nOrder number#2945467\n\nDateFeb 25\n\nPayment method\n\nYour purchaseA$72.00 /year\n\nTotalA$72.00\n\nQuiet Fire Yoga\n\nOrder Summary\n\nSingle class\n\n\u00a320.00\n\nMat rental\n\n\u00a32.00\n\nTotal\n\n\u00a322.00\n\nPayment method\n\nHSBC\n\n\u2022\u2022\u2022\u2022 4242\n\n\u00a322.00\n\nThank you!\n\nYour payment was successful.\n\nOrder number#194756\n\nDateFeb 20\n\nPayment method\n\nYour purchase\u00a322.00\n\nTotal\u00a322.00\n\nDaybreak Yoga\n\nOrder Summary\n\nUnlimited yoga subscription\n\nYearlysave 25%\n\n$999.00 /year\n\nBilled now\n\n$999.00\n\nCard\n\nKlarna\n\nPay $999.00\n\nThank you!\n\nYour unlimited yoga subscription is now active.\n\nOrder number#9803890\n\nDateJan 20\n\nPayment method\n\nYour plan$999.00 /year\n\nTotal$999.00\n\ndashboard.zenflow.com\n\nZenflow\n\nConnected Accounts\n\nAccounts\n\nAccount country\n\nPayment balance (USD)\n\nVolume (USD)\n\nVital Flow\n\nCanada\n\n$8,348.00\n\n$71,562.98\n\nDaybreak Yoga\n\nUnited States\n\n$1,502.00\n\n$7,880.00\n\nSacred Space\n\nUK\n\n$1,247.00\n\n$24,569.09\n\nJackson Hot Yoga\n\nAustralia\n\n$3,660.00\n\n$12,643.30\n\nHarmony Flow\n\nUnited States\n\n$30,930.00\n\n$294,669.65\n\nBalance at Brunch\n\nCanada\n\n$335.00\n\n$3,650.36\n\nBreathline Studio\n\nUnited States\n\n$2,245.00\n\n$8,608.00\n\nQuiet Fire Yoga\n\nUK\n\n$388.00\n\n$1,568.87\n\nZenith Zen\n\nAustralia\n\n$660.00\n\n$1,643.30\n\nM.E. Yoga\n\nCanada\n\n$4,424.00\n\n$6,709.60\n\n$999.00\n\n![](https://images.stripeassets.com/fzn2n1nzq965/3NcSrMqMgaKe75QNr8wZI8/46d520dfc48c5b9f1c59dcde9460b58c/connect-bento-card-background-image.jpg?w=1232&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/43eqkFV1GG5GqcbNNeEzVp/8f4705b1b80a4c835c2960ed8055d649/ConnectMobileBackground.jpg?w=296&q=90)\n\n![](https://images.stripeassets.com/fzn2n1nzq965/6qXXr6LHgF0pDzCKGr90jG/ee23b420081aa216b844b2117cc5ff3d/sessions-2027-homepage-bg.png?w=296&q=80)![](https://images.stripeassets.com/fzn2n1nzq965/NRgo5Rfm6QXsF9v5qN7Gy/12ac459d83d061a71e45fc1953239e18/sessions-2027-homepage-bg-mobile.png?w=368&q=80)\n\nBuilding the economic infrastructure for AI\n\nSee what's next for global commerce at Sessions 2027.\n\n[Register now](https://stripesessions.com/?utm_campaign=TCnK5de17i4NOCT41cPDNI9hz)\n\n## The backbone of\u00a0global commerce\n\n135+\n\ncurrencies and payment methods supported\n\n$1.9T\n\nin payments volume processed in 2025\n\n99.999%\n\nhistorical uptime for Stripe services\n\n200M+\n\nactive subscriptions managed on Stripe Billing\n\n135+\ncurrencies and payment methods supported\n\n$1.9T\nin payments volume processed in 2025\n\n99.999%\n[historical uptime](https://status.stripe.com/) for Stripe services\n\n200M+\nactive subscriptions managed on Stripe Billing\n\n![](https://images.stripeassets.com/fzn2n1nzq965/7iwVhEHuNr5enwnkdi5vF0/221ef0ed4b2645423151dc17202ce4e4/dataviz-fallback_2x.png?w=296&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/64K1iZhe99ADmiTzeY5TeI/47cfb0a595bbe98513df60c751aad398/volume-fallback_2x.png?w=296&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/3SSo3PvsWE5lIEvc8xdMxs/df73b1b2269139f7466517ee14967847/uptime-fallback_2x.png?w=296&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/6qa6IWCkNVnR0GhesY6Vzx/350d2ff12acb6b9677def4bf98b8251c/subscriptions-fallback_2x.png?w=296&q=90)\n\n![](https://images.stripeassets.com/fzn2n1nzq965/63zO5Z4CABvFl3pLLhnu3l/a9c12c883f820dc29d29fa0b9dcb0814/DatavizStatic3x.png?w=768&q=90)\n\n## Powering businesses of all sizes.\n\nRun your business on a reliable platform that adapts to your needs.\n\n* * *\n\n### Hertz unifies commerce with Stripe.\n\n[Read the story](https://stripe.com/customers/hertz)\n\n![Aerial view of a street intersection where the crosswalks form a slanted parallelogram, imitating the Stripe logo.](https://images.stripeassets.com/fzn2n1nzq965/24BNV3GGtvCprFLrYovyaa/b2eac20a1d5ec75e4bff3888b998d163/enterprise-accordion-hertz.png?w=296&q=90)\n\n160\n\ncountries\n\n11K+\n\nlocations globally\n\nProducts used\n\nPayments, Terminal, Connect, Radar, and Stripe Sigma\n\n[Read the story](https://stripe.com/customers/hertz)\n\n### URBN consolidates $5 billion in online and in-store revenue onto Stripe.\n\n[Read the story](https://stripe.com/customers/urbn)\n\n![Exterior view of a clothing boutique with a large window display showcasing garments, where the window frame forms Stripe's parallelogram logo.](https://images.stripeassets.com/fzn2n1nzq965/37wKFanVluouT2iEZUbD0H/f75e77141e1330ad81ea18c6aea65f0c/enterprise-accordion-urbn.png?w=296&q=90)\n\n5+\n\nconsumer brands in retailer portfolio\n\n700+\n\nstore locations\n\nProducts used\n\nPayments, Terminal, Connect, Stripe Sigma, Radar, and Link\n\n[Read the story](https://stripe.com/customers/urbn)\n\n### Instacart powers online grocery delivery with Stripe.\n\n[Read the story](https://stripe.com/customers/instacart)\n\n![Overhead view of a door stoop with a grocery delivery bag containing flowers, bread, olive oil, and produce, where the bag's shape forms Stripe's parallelogram logo.](https://images.stripeassets.com/fzn2n1nzq965/1v5hJ2NWvKpQfVbMqOzCpE/c900b9ed4c288f7cf0a0dced5f4983f2/enterprise-accordion-instacart.png?w=296&q=90)\n\n600K+\n\nshoppers\n\n1.8K\n\nretail partners across nearly 100K stores\n\nProducts used\n\nPayments, Connect, Data Pipeline, and Issuing\n\n[Read the story](https://stripe.com/customers/instacart)\n\n### Le Monde improves local and international payments with Stripe.\n\n[Read the story](https://stripe.com/customers/le-monde)\n\n![Street view of a traditional Parisian newspaper kiosk with yellow-framed windows displaying publications, where the window frame forms Stripe's parallelogram logo.](https://images.stripeassets.com/fzn2n1nzq965/5AQ9A87KzwpPy4CD3uPz5C/4afd1a1e9d6e1d698c4c7c74a4868822/enterprise-accordion-lemonde.png?w=296&q=90)\n\n100%\n",
+        "char_count": 10000,
+        "error": null
+      },
+      {
+        "url": "https://stripe.com/pricing",
+        "path": "/pricing",
+        "provider_used": "firecrawl",
+        "http_status": 200,
+        "latency_ms": 1882.6,
+        "raw_text": "![](https://stripe.com/pricing)![](https://stripe.com/pricing)\n\n8\u00a0sales reps available\n\nWe're here to discuss your business needs.\n\nChat now\u00a0with sales\n\n# Standard\n\nAccess a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees.\n\n[Get started](https://dashboard.stripe.com/register)\n\n## 2.9% + 30\u00a2\n\nper successful transaction for domestic\u00a0cards\n\n# Custom\n\nDesign a custom package\u2014 available for businesses with large payments volume or unique business models.\n\n[Contact sales](https://stripe.com/contact/sales)\n\nIC+ pricing\n\nVolume discounts\n\nMulti-product discounts\n\nCountry-specific rates\n\nOnline and in-person payments, recurring billing, embedded payments, and much more.\n\n[Custom pricing](https://stripe.com/pricing#custom-pricing)\n\nOptimize checkout conversion, accept local payment methods, and increase acceptance rates.\n\nAn online payments platform engineered for growth.\n\n[Start now](https://dashboard.stripe.com/register)\n\n- Increase customer acquisition with 100+ payment methods.\n\n- Improve conversion with Link, Stripe\u2019s accelerated checkout.\n\n- Get AI-powered fraud protection for card payments with Radar Lite.\n\n- Save engineering time with pre-built UIs.\n\nAccept widely used credit and debit cards, prepaid cards, and digital wallets for online payments.\n\n**2.9% + 30\u00a2**\nper successful transaction for domestic\u00a0cards\n\n+\n\n0.5%\n\nfor [manually entered cards](https://support.stripe.com/questions/manually-entered-card-payments)\n\n+\n\n1.5%\n\nfor international cards\n\n+\n\n1%\n\nif [currency conversion](https://docs.stripe.com/currencies) is required\n\nLet your customers buy something and pay for it in installments over time.\n\n**5.99% + 30\u00a2**\nper successful transaction for\u00a0Klarna\n[See more payment methods](https://stripe.com/pricing/local-payment-methods)\n\nOffer bank debits, bank transfers, and other locally relevant payment methods.\n\n**0.8%**\nACH Direct\u00a0Debit\n\n$5.00 cap\n\n[See more payment methods](https://stripe.com/pricing/local-payment-methods)\n\nEnable customers globally to pay with stablecoins.\n\n**1.5%**\nof the transaction amount in\u00a0USD\n\nIncluded: conversion to fiat, wallet and AML screening, fraud prevention, gas sponsorship\n[Learn more](https://docs.stripe.com/crypto/stablecoin-payments)\n\nRespond to card payment disputes, also known as chargebacks.\n\n[Learn more](https://docs.stripe.com/disputes)\n\nDispute received fee\n**$15.00**\nfor each dispute you\u00a0receive.\n\nIn rare cases, network fees also\u00a0apply.\n\nDispute countered fee\n**$15.00**\nfor each dispute you respond to\u00a0manually.\n\nYou get this fee back for won disputes. You don't get this fee back for lost\u00a0disputes.\n[Learn more](https://docs.stripe.com/disputes)\nDispute appealed fee\n**$15.00**\nfor each dispute you\u00a0appeal.\n\nYou don't get this fee back, even if you win. Additional network fees\u00a0apply.\n[Learn more](https://docs.stripe.com/disputes/arbitration#network-fees)\n\nRespond to disputes with evidence that Stripe's AI prepares for you. You can also add your own evidence.\n\nSmart Disputes fee\n**30%**\nof the disputed amount for each dispute you\u00a0win.\n\nThere's no Smart Disputes fee for lost disputes. The dispute received fee still\u00a0applies.\n[Learn more](https://docs.stripe.com/disputes/smart-disputes)\n\nHelp reduce dispute rates with dispute prevention tools powered by Verifi from Visa and Ethoca from Mastercard.\n\n**Included**\n[Dispute deflection\u00a0lookups](https://docs.stripe.com/disputes/prevention-preview#deflection)\n**$15.00**\nper [Visa resolution](https://docs.stripe.com/disputes/get-started/prevention#rapid-dispute-resolution)\n**$15.00**\nper [Visa Compelling Evidence 3.0\u00a0block](https://docs.stripe.com/disputes/get-started/prevention#compelling-evidence-3.0-with-oi)\n**$29.00**\nper [Mastercard resolution](https://docs.stripe.com/disputes/get-started/prevention#ethoca-alerts)\n\nPayment optimizations\n\nIncluded with Payments\nIncluded at no additional charge for businesses on standard payments pricing\n\nVerify a customer's identity using 3D Secure, an authentication method, before an online card purchase.\n\nCustom pricing available for standalone 3DS. [Contact sales to learn more.](https://stripe.com/contact/sales)\n\n**Included**\nwith\u00a0Payments\n\nIncluded at no additional charge for businesses on standard payments pricing\n\n$0.03\n\nper 3D Secure attempt for accounts with custom pricing.\n\n[Learn more](https://stripe.com/payments/authentication)\nStandalone 3DS\n**$0.12**\nper [standalone 3DS\u00a0attempt](https://docs.stripe.com/payments/3d-secure/standalone-3d-secure)\n\nUse the standalone 3DS API to run EMV 3D Secure (3DS) authentication and authorize the payment with any payment service provider (PSP).\n\nIncrease acceptance rates and reduce card processing costs with AI-powered payment optimizations, inclusive of Adaptive Acceptance, card account updater and network tokens.\n\n[Individual pricing](https://stripe.com/authorization-boost/#pricing) available for Adaptive Acceptance, card account updater, and network tokens.\n\n**Included**\nwith\u00a0Payments\n\nIncluded at no additional charge for businesses on standard payments pricing\n\n0.2%\n\nper successful online card transaction for accounts with custom payments pricing\n\n[Learn more](https://stripe.com/authorization-boost)\n\nMore features\n\nPresent prices in local currencies to your customers, tailoring customer experience and increasing revenue.\n\n**Included**\nwith\u00a0Payments\n\nIncluded at no additional charge for businesses on standard payments pricing\n\nCustomers will be presented a conversion fee starting at\n\n2%\n\n[Learn more](https://docs.stripe.com/payments/checkout/adaptive-pricing)\n\nAccess funds within minutes through an eligible debit card or bank account. Alternatively, pay out your funds on our [standard schedule](https://docs.stripe.com/payouts#receiving-payouts) for free.\n\n**1.5%**\nof Instant Payouts\u00a0volume\n\nMinimum fee of 50\u00a2\n\n( [Pricing differs for Connect\u00a0users](https://stripe.com/connect/pricing))\n[Learn more](https://stripe.com/payments/payouts)\n\nConvert currencies instantly from your multi-currency settlement funds within your payments balance.\n\n**Starting at**\n\n**0.5%**\nof the converted\u00a0amount\n[Learn more](https://docs.stripe.com/instant-currency-conversion)\n\nRoute payment requests to other processors while tokenizing and storing card details in Stripe's PCI-compliant vault.\n\n**Contact sales**\nContact your Stripe representative or [Stripe\u00a0support](https://dashboard.stripe.com/login?redirect=https%3A%2F%2Fsupport.stripe.com%2Fcontact%2Femail%3Fquestion%3Dother%26topic%3Dpayment_apis%26subject%3DHow%2520can%2520I%2520access%2520the%2520Vault%2520and%2520Forward%2520API%3F%26body%3DWhat%2520endpoint%28s%29%2520would%2520you%2520like%2520to%2520forward%2520card%2520details%2520to%3F).\n[Learn more](https://docs.stripe.com/payments/vault-and-forward)\n\nSet and manage prices in multiple currencies with rate locking for up to 24 hours.\n\n**1%**\nper successful transaction\n\nRate locking starting at\n\n+\n\n0.07%\n\n[Learn more](https://docs.stripe.com/currencies/localize-prices/fx-quotes-api)\n\nUse a secure payment primitive that helps agents facilitate purchases on behalf of customers.\n\n**$0.15**\nper SPT\u00a0issued\n[Learn more](https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens?agent-seller=agent)\n\nIncrease global conversion and reduce costs with built-in payment methods and faster checkout.\n\n[Start now](https://dashboard.stripe.com/register)\n\n- Reach over 300M consumers worldwide.\n\n- Enable your customers to check out in seconds with the optimized Link experience, 3x faster than non-Link customers.\n\n- Increase conversion, businesses with a large repeat customer base have seen an average returning user conversion increase of 14%.\n\nAccept widely used credit and debit cards.\n\n**2.9% + 30\u00a2**\nper successful transaction\n\n+\n\n1.5%\n\nfor international transactions\n\n+\n\n1%\n\nif currency conversion is required\n\nReach more global customers, reduce costs, and minimize cross-border exchange fees by offering stablecoins.\n\n**0.8%**\nper successful transaction\n\nPromotional rate through January 1, 2027;\n\n+\n\n0.2%\n\nthereafter\n\nConvert buyers globally by offering the payment methods they prefer in their market.\n\n**1.8% + 30\u00a2**\nper successful transaction\n\n+\n\n1.5%\n\nfor international transactions\n\n+\n\n1%\n\nif currency conversion is required\n\nReduce processing costs with frictionless bank payments with the confirmation speed of cards.\n\n**2.6% + 30\u00a2**\nper successful transaction\n\nOffer flexible buy now, pay later options to reach new buyers.\n\n**5.99% + 30\u00a2**\nper successful transaction\n\n+\n\n1.5%\n\nfor international transactions\n\n+\n\n1%\n\nif currency conversion is required\n\nNo-code links to sell online without a website.\n\n[Start now](https://dashboard.stripe.com/register/payment_links)\n\n- Accept payments in minutes by generating no-code links.\n\n- Sell products, offer subscriptions, and more.\n\n- Create at scale via our API to automate marketing campaigns and sales operations.\n\nAccept payments made using a payment link.\n\n**Included**\nwith\u00a0Payments\n\nIncluded at no additional charge for businesses on standard payments pricing\n\nUse your own domain while hosting your payments page or customer portal on Stripe.\n\n**$10.00**\nper\u00a0month\n[Learn more](https://support.stripe.com/questions/custom-domain-on-stripe-checkout-faq)\n\nAutomatically generate an invoice after a one-time purchase.\n\n**0.4%**\non transaction\u00a0total\n**$2.00**\ncap per\u00a0invoice\n[Learn more](https://support.stripe.com/questions/pricing-for-post-payment-invoices-for-one-time-purchases-via-checkout-and-payment-links)\n\nPrebuilt payment form optimized for conversion.\n\n[Start now](https://dashboard.stripe.com/register/checkout)\n\n- Save engineering time and get started quickly.\n\n- Reduce friction with features designed to improve conversion.\n\n- Customize with your branding.\n\nAccept payments made on Stripe Checkout.\n\n**Included**\nwith\u00a0Payments\n\nIncluded at no additional charge for businesses on standard payments pricing\n\nUse your own domain while hosting your payments page or customer portal on St",
+        "char_count": 10000,
+        "error": null
+      },
+      {
+        "url": "https://stripe.com/careers",
+        "path": "/careers",
+        "provider_used": "firecrawl",
+        "http_status": 200,
+        "latency_ms": 1677.5,
+        "raw_text": "# Implement the conditions for prosperity\n\n![A caterpillar on a white flower stem, framed by flowing purple and orange ribbons over a classical painting.](https://images.stripeassets.com/fzn2n1nzq965/1cayjrDm59qi90I6JvuKQU/2939f92769678738695c0d413833cfbd/CareersIndexHero.png?w=296&q=90)![A caterpillar on a white flower stem, framed by flowing purple and orange ribbons over a classical painting.](https://images.stripeassets.com/fzn2n1nzq965/XS65iFYHfGbrd64R6coNd/8e29c7d102980ed2f55f8309fc9b67c3/careers_opportunity_hero_mobile.png?w=400&q=90)\n\n## Our mission is to increase economic growth.At Stripe, you can make that happen.\n\nWe exist to increase economic growth, and we pursue it on every front: by building tools that make it easier and cheaper for ambitious businesses to start and scale, by [publishing](https://press.stripe.com/) [ideas](https://worksinprogress.co/) that advance progress, and by creating the economic infrastructure for AI. Your work will define how the world transacts.\n\n![Two people talking on a bench in a sunlit, plant-filled office atrium with floor-to-ceiling windows.](https://images.stripeassets.com/fzn2n1nzq965/7h8bvds3srWFWVc5huxzIE/a04d92cde843ec993be4096ec423f7be/StripeCareersOffice2.png?w=609&q=90)![A person working on a laptop in a sunlit office lounge, seated in a row of green chairs along floor-to-ceiling windows.](https://images.stripeassets.com/fzn2n1nzq965/54hLtSygOU8x1zoSSCMTxc/9fefd86668a82827e47bd7c39b21050c/StripeCareersOffice1.png?w=609&q=90)\n\n### Speed and craft compound\n\nOur goal is to get faster as Stripe grows. We also revere craftsmanship and obsess over every detail. The tension between those two operating principles\u2014speed and craft\u2014defines how we work.\n\n### Better defaults exist\n\nWe don\u2019t assume the best way to do something is the way it\u2019s always been done. We rethink from first principles how financial services should work, and welcome new ideas from every corner of the company.\n\n### Built for the best\n\nWe power the world\u2019s most ambitious companies because we\u2019re obsessed with their success, rigorous about the details, creative in our approach, and always moving with urgency.\n\n## We\u2019re building the economic infrastructure for AI\n\nAI is replatforming the global economy. Stripe is building infrastructure to make it possible, including real-time agent micropayments, protocols that let software transact autonomously, and fraud prevention for a new generation of threats. These are just some of the challenges you\u2019ll be working on.\n\n![Two people descend a green-railed staircase in an open multi-story office, with a colorful mural on the floor below.](https://images.stripeassets.com/fzn2n1nzq965/1vPBNbNmdXE3zyQNQQpAWi/9f242ac1f2d6b1dfefb1d5d41fd6cb9a/careers_opportunity_ai_infrastructure.png?w=1266&q=90)![Two people descend a green-railed staircase in an open multi-story office, with a colorful mural on the floor below.](https://images.stripeassets.com/fzn2n1nzq965/xo1kVSeViykkfHLfkbhns/e5fa226ce5c687654483208696c95663/careers_opportunity_ai_infrastructure_mobile.png?w=533&q=90)\n\n## Around 1.7% of global GDP runs on Stripe.Behind every transaction is something someone here built.\n\n## Solve the problems that matter at scale\n\nStripe is focused on [improving](https://stripe.com/about) the conditions for economic growth and prosperity. We\u2019re seeing less growth in the 21st century than we did in the 20th. In rich countries, slower growth corresponds to less innovation and more fractious politics. In poor countries, it means sustained material deprivation. In either case, we need to do better, and we want your help.\n\nStripe is large enough that individual products and projects can be rapidly deployed to a meaningful fraction of the world\u2019s businesses, but small enough that individual agency still has outsized impact. Small teams can impact how millions of businesses grow.\n\nRight now the global economy is replatforming around AI, creating new opportunities for growth. We\u2019re at the center of this, and we think the best work is still in front of us.\n\nTo meet this moment, we\u2019re looking for people who move with urgency, like hard problems, and want their work to matter at a time of great change. If that\u2019s you, there\u2019s no better place to build your career.\n\n100+industry leaders each process more than $1B annually on Stripe\n\n$1.9Tin payments volume processed in 2025\n\n88%of businesses on the Forbes AI 50 run on Stripe\n\n50+countries where Stripe is available to businesses\n\n### Stripe\u2019s product roadmap.\n\nSee a roadmap of the products and features in active development across Stripe.\n\n[View the roadmap](https://stripe.com/roadmap)\n\n### Businesses on Stripe generated $1.9T in 2025.\n\nOur annual letter explores the trends defining the internet economy.\n\n[Read the letter](https://stripe.com/annual-updates/2025)\n\n### The Stripe Young Scientist & Technology Exhibition.\n\nLearn how Stripe is championing the next generation of Irish innovators.\n\n[Learn more](https://stripeyste.com/)\n\n### Meet minions.\n\nLearn about minions, Stripe\u2019s one-shot, end-to-end AI coding agents.\n\n[Read on Stripe.dev](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)\n\n### Explore Stripe Economics.\n\nGet insights on internet economy data and analysis from Stripe Chief Economist Ernie Tedeschi\u2019s Substack newsletter.\n\n[Read on Substack](https://www.stripeeconomics.com/)\n\n### Stripe\u2019s open source CLI.\n\nStripe Projects lets you (or your agents) create and manage your software stack directly from the command line.\n\n[Learn more](https://projects.dev/)\n\nItem 1 of 6: Stripe\u2019s product roadmap.\n\n- ![](https://images.stripeassets.com/fzn2n1nzq965/55vVK49UfRyJ0ZK7xoPac1/47cdc6e5ea0102417430ceda58a86745/roadmap-mobile.png?w=336&q=90)\n\nStripe\u2019s product roadmap.See a roadmap of the products and features in active development across Stripe.\n\n[View the roadmap](https://stripe.com/roadmap)\n\n- ![](https://images.stripeassets.com/fzn2n1nzq965/yqIFyZRGU5zDwdUsWtUyM/25b9f23c748c4d54079a09016fde59d8/annual-letter-mobile.png?w=336&q=90)\n\nBusinesses on Stripe generated $1.9T in 2025.Our annual letter explores the trends defining the internet economy.\n\n[Read the letter](https://stripe.com/annual-updates/2025)\n\n- ![](https://images.stripeassets.com/fzn2n1nzq965/73O480mL3mYm6RmB1CaLtA/cb7a17b577b713fcf89e2240979e2293/Young_Scientist_-_mobile.png?w=336&q=90)\n\nThe Stripe Young Scientist & Technology Exhibition.Learn how Stripe is championing the next generation of Irish innovators.\n\n[Learn more](https://stripeyste.com/)\n\n- ![](https://images.stripeassets.com/fzn2n1nzq965/7gmyVj2OFwNEPQA2vSk4LG/ab6f3b88b513351903011c3960691d5d/minions_-_mobile.png?w=336&q=90)\n\nMeet minions.Learn about minions, Stripe\u2019s one-shot, end-to-end AI coding agents.\n\n[Read on Stripe.dev](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)\n\n- ![](https://images.stripeassets.com/fzn2n1nzq965/2AmhzmHYMkheEmgUTWQSnZ/ca2c5e9cf6e3bbd13d6375c678eb96bb/stripe-econ-mobile.png?w=336&q=90)\n\nExplore Stripe Economics.Get insights on internet economy data and analysis from Stripe Chief Economist Ernie Tedeschi\u2019s Substack newsletter.\n\n[Read on Substack](https://www.stripeeconomics.com/)\n\n- ![](https://images.stripeassets.com/fzn2n1nzq965/7oebVzSXECKTFZCXSiQjIW/ab3cbf1ff675a0b5ba5ffc49fbe3021b/stripe-projects-mobile.png?w=336&q=90)\n\nStripe\u2019s open source CLI.Stripe Projects lets you (or your agents) create and manage your software stack directly from the command line.\n\n[Learn more](https://projects.dev/)\n\n### Frequently asked questions\n\nWhat does it take to do well at Stripe?\n\nThe bar at Stripe is high, and the people who do well here tend to share a few traits. We find that success depends less on background and more on how Stripes approach their work and handle the challenges that inevitably arise at a fast-moving and dynamic company.Successful Stripes tend to be motivated by our mission. That\u2019s what fuels their ambition and their sense of ownership, which extends beyond their own expertise. At Stripe, we\u2019re in this together, and you\u2019ll fix things that don\u2019t \u201cbelong\u201d to you. People who thrive here also tend to choose challenge over comfort. When something doesn\u2019t add up, they get curious about why, and they change their mind when the evidence shows they were wrong.\n\nWhat does career growth look like at Stripe?\n\nFast, if you seek it out. Stripe gives people ownership early, which means you could find yourself leading significant work sooner than you would elsewhere. Promotions are tied to demonstrated impact, not tenure. We invest in development through stretch projects, direct feedback, and options for internal mobility.\n\nWhat should I expect during the Stripe hiring process?\n\nMost processes include a recruiter screen, a technical or skills-based assessment, and a series of interviews with the team you\u2019d be joining. Timelines vary by role, level, and location\u2014some move in a few weeks, others take longer. We try to work quickly and give clear feedback at every stage.\n\nHow do I know if a Stripe recruiter contacting me is legitimate?\n\nStripe recruiters reach out through official channels\u2014LinkedIn or an @stripe.com email address\u2014and will never ask for payment, personal financial information, or login credentials at any point in the process. If something feels off, trust that instinct.\n\n### More on careers at Stripe\n\n- [![Two people share a laptop on cushion-lined tiered seating, with colleagues working on an open mezzanine above.](https://images.stripeassets.com/fzn2n1nzq965/6cqAsekyzXiySBVip9v4k2/a281b8bff17d83fcdbc06726196d1a23/next_compatibility.png?w=432&q=90)\\\\\n\\\\\nLearn how successful Stripes operate, and see if Stripe is right for you.\\\\\n\\\\\nCompatibility](https://stripe.com/careers/compatibility)\n\n- [![Two people laugh together over laptops at a wooden table in a bookshelf-lined office library.](https://images.stripeassets.com/fzn2n1nzq965/plniHVkU5NPf89NPsxMAw/ba317a479face77c5adf6f430ed00a61/next_emerging-talent.png?w=432&q=90)\\\\\n\\\\\nStart your car",
+        "char_count": 10000,
+        "error": null
+      },
+      {
+        "url": "https://stripe.com/about",
+        "path": "/about",
+        "provider_used": "firecrawl",
+        "http_status": 200,
+        "latency_ms": 1264.5,
+        "raw_text": "![](https://images.stripeassets.com/fzn2n1nzq965/4MPYV6Fc2uW8OB47YSy0vr/6243c19e884ed4fad4286bb73968bbb0/stripe_about_gram.png?w=298&q=100)\n\nStripe is a technology company focused on improving the conditions for economic growth and prosperity.\n\nWe build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale.\n\nMore than 5 million [businesses](https://stripe.com/customers) build on Stripe, spanning the economic frontier\u2014from solo founders to established enterprises\u2014united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.7% of global GDP.\n\nWhile economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches.\n\nOur own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make [upgrades to our products](https://stripe.com/roadmap) every single day to deliver compounding gains to our customers. We maintain some of the most [reliable APIs](https://status.stripe.com/) on the internet. We build entirely new [pieces](https://tempo.xyz/) of [financial](https://mpp.dev/) [infrastructure](https://joinopenstandard.com/) to enable new ideas. And our significant advances in [risk and fraud](https://stripe.com/radar) infrastructure over many years are making the internet economy safer and more accessible.\n\nWe recognize that markets work best when they are embedded in hospitable cultures. In addition to building tools for businesses, we also [publish](https://press.stripe.com/) [ideas](https://worksinprogress.co/) that we think are conducive to economic and technological advancement, and make [unconventional](https://public-goods.stripe.com/) [bets](https://www.interceptfund.com/) that we think will have a long-term impact on growth. In the words of Deirdre McCloskey, economic growth ensues when people possess the freedom to \u201chave a go,\u201d and we think that free exchange and free societies go hand in hand.\n\nHave a question?\n\n[Get in touch](https://stripe.com/contact/sales)\n\nBuilding with Stripe?\n\n[Explore our Docs](https://docs.stripe.com/)\n\nWant to work at Stripe?\n\n[View open roles](https://stripe.com/careers)\n\n[![](https://images.stripeassets.com/fzn2n1nzq965/4fvmNDAF6Wkf13cWSr3CX8/0c548935a56c656c8a55e8bf91e9bc9a/Customers_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/1DnCXAMCo86A1KvepKkzmc/75cb716983829e78b41981e8946b5207/Roadmap_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/28UZrzDBft01Rub4HGCTm5/c962903f68d131548afbe2214d7202a2/Stat_hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/50TIm75ZJejeKBinHWSHuD/558947fade44494baa182639057ba9dc/Tempo_hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/4vXE53YYSX3ysklfb0hVRv/6d27ddeb413ce2821af4c67a523215f1/MPP.DEV_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/4HY3fJzV3P6MNlhFr3VAhY/9fcff0f8271259af6cb77317484e811a/Open_Standard_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/3PSPzVsgYC85L6Q63Rjink/89bd7c8533d684700030c39dcb47b40c/Radar_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/5HKoXIRHSZWlfoAWBhEiOp/fe3ba7b2fa8532adade303f187df2d40/MPP.DEV_Hover-1.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/Si5CM5QEs3ahhIphtQ745/591f6dd11059dc3e60fce71d9e494089/Works_in_Progress_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/Z5wshBACD5Z96vbP1bme1/ff4c057555ac7741e6b5a5c957d614a9/pub-goods-about.jpg?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/6m0lFCUz5s1FlUvjwtD7gT/b5d85f2faecbcd67d12db6680aff1fd3/Intercept_Hover.png?w=310&q=90)\\\\\nstripe.com/customers](https://stripe.com/customers)\n\n[![](https://images.stripeassets.com/fzn2n1nzq965/4fvmNDAF6Wkf13cWSr3CX8/0c548935a56c656c8a55e8bf91e9bc9a/Customers_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/1DnCXAMCo86A1KvepKkzmc/75cb716983829e78b41981e8946b5207/Roadmap_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/28UZrzDBft01Rub4HGCTm5/c962903f68d131548afbe2214d7202a2/Stat_hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/50TIm75ZJejeKBinHWSHuD/558947fade44494baa182639057ba9dc/Tempo_hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/4vXE53YYSX3ysklfb0hVRv/6d27ddeb413ce2821af4c67a523215f1/MPP.DEV_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/4HY3fJzV3P6MNlhFr3VAhY/9fcff0f8271259af6cb77317484e811a/Open_Standard_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/3PSPzVsgYC85L6Q63Rjink/89bd7c8533d684700030c39dcb47b40c/Radar_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/5HKoXIRHSZWlfoAWBhEiOp/fe3ba7b2fa8532adade303f187df2d40/MPP.DEV_Hover-1.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/Si5CM5QEs3ahhIphtQ745/591f6dd11059dc3e60fce71d9e494089/Works_in_Progress_Hover.png?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/Z5wshBACD5Z96vbP1bme1/ff4c057555ac7741e6b5a5c957d614a9/pub-goods-about.jpg?w=310&q=90)![](https://images.stripeassets.com/fzn2n1nzq965/6m0lFCUz5s1FlUvjwtD7gT/b5d85f2faecbcd67d12db6680aff1fd3/Intercept_Hover.png?w=310&q=90)\\\\\nstripe.com/customers](https://stripe.com/customers)",
+        "char_count": 5688,
+        "error": null
+      }
+    ],
+    "total_latency_ms": 1884.3,
+    "combined_char_count": 35688,
+    "warnings": []
+  },
+  "drex_scores": {
+    "icp_tier": "tier_1_enterprise",
+    "icp_tier_confidence": 0.9916,
+    "tier_probabilities": {
+      "tier_1_enterprise": 0.9932508990719937,
+      "tier_2_midmarket": 0.005735730001056906,
+      "tier_3_smb": 0.00042612395622556394,
+      "disqualified_personal_or_student": 0.00030357638531811125,
+      "spam": 0.00028367058540571666
+    },
+    "has_enterprise_signals": 0.9921,
+    "is_b2b_dev_ai_icp": 0.9994,
+    "active_growth_or_hiring": 0.9824,
+    "high_buying_intent": 0.9992,
+    "personal_email_high_intent": null,
+    "latency_ms": 967.9,
+    "input_tokens": 3328,
+    "output_tokens": 347
+  },
+  "draft_company_summary": "Stripe is a technology company focused on improving conditions for economic growth and prosperity by building programmable financial infrastructure and online payment solutions.",
+  "verification": {
+    "verified_claims": [
+      {
+        "claim_id": "c1",
+        "statement": "Stripe builds programmable financial infrastructure to make it easier and cheaper for any business to start and scale.",
+        "source_url": "https://stripe.com/about",
+        "verbatim_snippet": "We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale.",
+        "category": "product",
+        "layer1_verbatim_pass": true,
+        "layer2_entailment_score": 0.9832,
+        "layer2_entailment_pass": true,
+        "final_status": "verified",
+        "failure_reason": null
+      }
+    ],
+    "stripped_claims": [],
+    "citation_pass_rate": 1.0,
+    "safe_fallback_triggered": false,
+    "final_brief_bullets": [
+      "Alex Chen (VP of Platform Infrastructure) submitted an inbound evaluation request for multi-region preview environments and SOC2 Type II + SAML SSO across 180 engineers.",
+      "Stripe operates large-scale financial infrastructure powering millions of businesses globally."
+    ],
+    "final_email_subject": "EdgeScale Cloud preview environments for Stripe",
+    "final_email_body": "Hi Alex, saw your note on evaluating EdgeScale Cloud for your 180-engineer infrastructure team, specifically regarding multi-region preview environments and enterprise controls like SOC2 Type II and SAML SSO.\n\nGiven Stripe's engineering scale, zero-config global edge deployments can significantly accelerate your staging workflows without adding operational overhead.\n\nDo you have 10 minutes this Thursday to review your preview requirements?",
+    "cliches_stripped": []
+  },
+  "crm_sync": {
+    "provider": "hubspot",
+    "sync_mode": "hubspot_read_live_write_dry_run",
+    "matched_existing_customer": false,
+    "csm_name": null,
+    "csm_email": null,
+    "account_plan": null,
+    "matched_account_id": null,
+    "matched_contact_id": null,
+    "assigned_owner_id": "105941548",
+    "assigned_owner_name": "KABIR aura",
+    "assigned_owner_email": "gamingaura24x7@gmail.com",
+    "payload_preview": {
+      "contact": {
+        "email": "alex.chen@stripe.com",
+        "firstname": "Alex",
+        "lastname": "Chen",
+        "jobtitle": "VP of Platform Infrastructure",
+        "company": "Stripe",
+        "hubspot_owner_id": "105941548"
+      },
+      "company": {
+        "domain": "stripe.com",
+        "name": "Stripe"
+      },
+      "icp_tier": "tier_1_enterprise",
+      "route_decision": "route_to_ae",
+      "brief_summary": "Stripe is a technology company focused on improving conditions for economic growth and prosperity by building programmable financial infrastructure and online payment solutions."
+    },
+    "missing_scopes_hint": "HubSpot token has live read scopes (contacts, companies, owners) but lacks crm.objects.contacts.write; add a Private App token (pat-...) for live writes.",
+    "error": null
+  },
+  "slack": {
+    "approval_id": "slk_f7f5a72f4dd34a",
+    "channel_id": "preview-channel",
+    "message_ts": "",
+    "dispatch_mode": "preview_only",
+    "status": "pending",
+    "actor": "",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Inbound Lead: Stripe (Alex Chen)"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*TIER_1_ENTERPRISE* | Route: `route_to_ae`\n*Contact:* Alex Chen \u2014 VP of Platform Infrastructure (`alex.chen@stripe.com`)\n*Assigned AE:* KABIR aura | *Speed-to-Lead:* 9.67s | *Citations:* 1 verified / 0 stripped"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*Verified AE Brief:*\n\u2022 Alex Chen (VP of Platform Infrastructure) submitted an inbound evaluation request for multi-region preview environments and SOC2 Type II + SAML SSO across 180 engineers.\n\u2022 Stripe operates large-scale financial infrastructure powering millions of businesses globally."
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "*Draft Email \u2014 Subject:* `EdgeScale Cloud preview environments for Stripe`\n```Hi Alex, saw your note on evaluating EdgeScale Cloud for your 180-engineer infrastructure team, specifically regarding multi-region preview environments and enterprise controls like SOC2 Type II and SAML SSO.\n\nGiven Stripe's engineering scale, zero-config global edge deployments can significantly accelerate your staging workflows without adding operational overhead.\n\nDo you have 10 minutes this Thursday to review your preview requirements?```"
+        }
+      },
+      {
+        "type": "actions",
+        "elements": [
+          {
+            "type": "button",
+            "text": {
+              "type": "plain_text",
+              "text": "Approve & Send Email"
+            },
+            "style": "primary",
+            "action_id": "approve_and_send",
+            "value": "run_8c790b021ad5"
+          },
+          {
+            "type": "button",
+            "text": {
+              "type": "plain_text",
+              "text": "Edit Draft"
+            },
+            "action_id": "open_edit_modal",
+            "value": "run_8c790b021ad5"
+          },
+          {
+            "type": "button",
+            "text": {
+              "type": "plain_text",
+              "text": "Route to AE"
+            },
+            "action_id": "route_to_ae",
+            "value": "run_8c790b021ad5"
+          },
+          {
+            "type": "button",
+            "text": {
+              "type": "plain_text",
+              "text": "Disqualify"
+            },
+            "style": "danger",
+            "action_id": "disqualify",
+            "value": "run_8c790b021ad5"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "steps": [
+    {
+      "name": "Edge-Case Guardrails",
+      "status": "ok",
+      "latency_ms": 1787.0,
+      "summary": "Passed pre-research checks (stripe.com).",
+      "details": {
+        "email_domain": "stripe.com",
+        "company_domain": "stripe.com",
+        "personal_email_override": false,
+        "personal_intent_score": null
+      }
+    },
+    {
+      "name": "Scraper Waterfall",
+      "status": "ok",
+      "latency_ms": 1884.3,
+      "summary": "Scraped 4/4 pages (35688 chars).",
+      "details": {
+        "providers": [
+          "firecrawl",
+          "firecrawl",
+          "firecrawl",
+          "firecrawl"
+        ]
+      }
+    },
+    {
+      "name": "Drex System-1 ICP Scoring",
+      "status": "ok",
+      "latency_ms": 967.9,
+      "summary": "Tier=tier_1_enterprise (conf=0.99, ent=0.99, intent=1.00)",
+      "details": {}
+    },
+    {
+      "name": "Gemini 3.5 Flash-Lite Drafter",
+      "status": "ok",
+      "latency_ms": 3250.5,
+      "summary": "Generated 1 cited claims & draft email (gemini_live).",
+      "details": {}
+    },
+    {
+      "name": "2-Layer Citation Verifier",
+      "status": "ok",
+      "latency_ms": 442.0,
+      "summary": "1 verified, 0 stripped (pass_rate=100%).",
+      "details": {}
+    },
+    {
+      "name": "CRM L2A & Round-Robin Sync",
+      "status": "ok",
+      "latency_ms": 1326.8,
+      "summary": "hubspot (hubspot_read_live_write_dry_run) -> Owner: KABIR aura",
+      "details": {}
+    }
+  ],
+  "total_latency_ms": 9667.0,
+  "estimated_cost_usd": 0.0012
+}

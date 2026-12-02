@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Databases & Local Data
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/.env*.local
+
+# Brag / HyperFrames heavy scratch artifacts
+brag-output/demo-clips/raw/
+brag-output/composition/.hyperframes/
+brag-output/snapshots/
+brag-output/ui-qa/
+
+# OS
+.DS_Store

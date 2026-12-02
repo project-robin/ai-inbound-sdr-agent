@@ -1,0 +1,65 @@
+<template id="scene-5-slack-hitl">
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f8fa;
+      color: #111318;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+    }
+    .top-bar {
+      position: absolute;
+      top: 42px;
+      left: 112px;
+      right: 112px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .bar-title {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #111318;
+    }
+    .bar-stat {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1d4ed8;
+    }
+    .bottom-confirm {
+      position: absolute;
+      bottom: 24px;
+      left: 360px;
+      right: 360px;
+      padding: 14px 28px;
+      border-radius: 10px;
+      background: #047857;
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      text-align: center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-5-slack-hitl" data-width="1920" data-height="1080">
+    <div class="top-bar" id="s5-top">
+      <div class="bar-title">One-click human approval + HubSpot sync</div>
+      <div class="bar-stat">Drex System One scores</div>
+    </div>
+    <div class="bottom-confirm" id="s5-ok">
+      Approved and sent, logged in HubSpot
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s5-top", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.20 }, 0.05);
+      tl.fromTo("#s5-ok", { opacity: 0, y: 18, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.24, ease: "back.out(1.6)" }, 2.18);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-5-slack-hitl"] = tl;
+    })();
+  </script>
+</template>

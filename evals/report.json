@@ -1,0 +1,84 @@
+{
+  "mode": "live",
+  "metrics": {
+    "total_leads": 5,
+    "routing_accuracy": 1.0,
+    "tier1_precision": 1.0,
+    "tier1_recall": 1.0,
+    "tier1_f1": 1.0,
+    "edge_case_accuracy": 1.0,
+    "citation_grounding_pass_rate": 0.8333,
+    "verified_claims": 5,
+    "stripped_claims": 1,
+    "p50_latency_ms": 11825.1,
+    "p95_latency_ms": 12644.7,
+    "avg_cost_usd": 0.0011
+  },
+  "results": [
+    {
+      "id": "lead_01",
+      "bucket": "tier_1_enterprise",
+      "expected_route": "route_to_ae",
+      "actual_route": "route_to_ae",
+      "expected_tier": "tier_1_enterprise",
+      "actual_tier": "tier_1_enterprise",
+      "route_match": true,
+      "verified_claims": 1,
+      "stripped_claims": 0,
+      "latency_ms": 7945.8,
+      "cost_usd": 0.0012
+    },
+    {
+      "id": "lead_02",
+      "bucket": "tier_1_enterprise",
+      "expected_route": "route_to_ae",
+      "actual_route": "route_to_ae",
+      "expected_tier": "tier_1_enterprise",
+      "actual_tier": "tier_1_enterprise",
+      "route_match": true,
+      "verified_claims": 1,
+      "stripped_claims": 0,
+      "latency_ms": 9693.4,
+      "cost_usd": 0.00118
+    },
+    {
+      "id": "lead_03",
+      "bucket": "tier_1_enterprise",
+      "expected_route": "route_to_ae",
+      "actual_route": "route_to_ae",
+      "expected_tier": "tier_1_enterprise",
+      "actual_tier": "tier_1_enterprise",
+      "route_match": true,
+      "verified_claims": 1,
+      "stripped_claims": 0,
+      "latency_ms": 11825.1,
+      "cost_usd": 0.00099
+    },
+    {
+      "id": "lead_04",
+      "bucket": "tier_1_enterprise",
+      "expected_route": "route_to_ae",
+      "actual_route": "route_to_ae",
+      "expected_tier": "tier_1_enterprise",
+      "actual_tier": "tier_1_enterprise",
+      "route_match": true,
+      "verified_claims": 0,
+      "stripped_claims": 1,
+      "latency_ms": 12644.7,
+      "cost_usd": 0.00115
+    },
+    {
+      "id": "lead_05",
+      "bucket": "tier_1_enterprise",
+      "expected_route": "route_to_ae",
+      "actual_route": "route_to_ae",
+      "expected_tier": "tier_1_enterprise",
+      "actual_tier": "tier_1_enterprise",
+      "route_match": true,
+      "verified_claims": 2,
+      "stripped_claims": 0,
+      "latency_ms": 12586.0,
+      "cost_usd": 0.00098
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+<template id="scene-6-drop-outro">
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f8fa;
+      color: #111318;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(17, 19, 24, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 19, 24, 0.045) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .metrics-stage {
+      position: absolute;
+      inset: 140px 160px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 32px;
+    }
+    .m-card {
+      border-radius: 16px;
+      border: 2px solid #d4d8e2;
+      background: #ffffff;
+      padding: 40px 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .m-val {
+      font-size: 88px;
+      font-weight: 800;
+      color: #1d4ed8;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+    }
+    .m-lbl {
+      margin-top: 12px;
+      font-size: 30px;
+      font-weight: 600;
+      color: #111318;
+    }
+    .outro-stage {
+      position: absolute;
+      inset: 108px 192px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .mark {
+      width: 112px;
+      height: 112px;
+      border-radius: 22px;
+      background: #1d4ed8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 46px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 28px;
+    }
+    .brand {
+      font-size: 84px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #111318;
+    }
+    .stack {
+      margin-top: 18px;
+      font-size: 28px;
+      font-weight: 500;
+      color: #374151;
+    }
+    .cta-pill {
+      margin-top: 36px;
+      padding: 16px 38px;
+      border-radius: 999px;
+      background: #111318;
+      color: #ffffff;
+      font-size: 30px;
+      font-weight: 700;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-6-drop-outro" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+
+    <div class="metrics-stage" id="metrics-stage">
+      <div class="m-card" id="m1">
+        <div class="m-val">96.7%</div>
+        <div class="m-lbl">30-lead routing accuracy</div>
+      </div>
+      <div class="m-card" id="m2">
+        <div class="m-val">100%</div>
+        <div class="m-lbl">Adversarial hallucination catch</div>
+      </div>
+      <div class="m-card" id="m3">
+        <div class="m-val">5.04s</div>
+        <div class="m-lbl">Median speed-to-lead</div>
+      </div>
+      <div class="m-card" id="m4">
+        <div class="m-val">$0.00042</div>
+        <div class="m-lbl">Average AI cost per lead</div>
+      </div>
+    </div>
+
+    <div class="outro-stage" id="outro-stage">
+      <div class="mark" id="o-mark">ES</div>
+      <div class="brand" id="o-brand">EdgeScale Inbound SDR</div>
+      <div class="stack" id="o-stack">Nace.AI Drex System One, Gemini 3.5 Flash-Lite, HubSpot, Slack</div>
+      <div class="cta-pill" id="o-cta">ai-inbound-sdr-agent</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#m1", { opacity: 0, y: 24, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.22, ease: "power4.out" }, 0.02);
+      tl.fromTo("#m2", { opacity: 0, y: 24, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.22, ease: "power4.out" }, 0.55);
+      tl.fromTo("#m3", { opacity: 0, y: 24, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.22, ease: "power4.out" }, 1.09);
+      tl.fromTo("#m4", { opacity: 0, y: 24, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.22, ease: "power4.out" }, 1.64);
+
+      tl.fromTo("#metrics-stage", { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.96, duration: 0.22 }, 2.18);
+      tl.fromTo("#outro-stage", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 2.38);
+      tl.fromTo("#o-mark", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.20, ease: "back.out(1.7)" }, 2.39);
+      tl.fromTo("#o-brand", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.22, ease: "power3.out" }, 2.50);
+      tl.fromTo("#o-stack", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.20 }, 2.65);
+      tl.fromTo("#o-cta", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.20, ease: "back.out(1.6)" }, 2.75);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-6-drop-outro"] = tl;
+    })();
+  </script>
+</template>

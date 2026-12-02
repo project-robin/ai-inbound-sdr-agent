@@ -1,0 +1,150 @@
+<template id="scene-3-citation-sniper">
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f8fa;
+      color: #111318;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+    }
+    .stage {
+      position: absolute;
+      inset: 108px 160px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 28px;
+    }
+    .heading {
+      font-size: 38px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #111318;
+    }
+    .card {
+      position: relative;
+      padding: 32px 36px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 2px solid #d4d8e2;
+    }
+    .card-verified {
+      border-color: #047857;
+    }
+    .card-hallucination {
+      border-color: #b45309;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 14px;
+    }
+    .claim-title {
+      font-size: 32px;
+      font-weight: 700;
+      color: #111318;
+    }
+    .status-pass {
+      font-size: 26px;
+      font-weight: 700;
+      color: #047857;
+      white-space: nowrap;
+    }
+    .status-fail {
+      font-size: 26px;
+      font-weight: 700;
+      color: #be123c;
+      white-space: nowrap;
+    }
+    .snippet {
+      border-left: 4px solid #1d4ed8;
+      padding-left: 18px;
+      font-size: 26px;
+      color: #374151;
+    }
+    .meter-wrap {
+      margin-top: 18px;
+      height: 12px;
+      border-radius: 999px;
+      background: #e2e5ec;
+      overflow: hidden;
+    }
+    .meter-fill {
+      height: 100%;
+      width: 100%;
+      background: #047857;
+      transform-origin: left center;
+    }
+    .kill-strike {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      top: 50%;
+      height: 6px;
+      background: #be123c;
+      transform-origin: left center;
+    }
+    .kill-banner {
+      margin-top: 6px;
+      padding: 18px 28px;
+      border-radius: 12px;
+      background: #be123c;
+      font-size: 30px;
+      font-weight: 800;
+      color: #ffffff;
+      text-align: center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-3-citation-sniper" data-width="1920" data-height="1080">
+    <div class="stage">
+      <div class="heading" id="c-hdr">Two-layer anti-hallucination citation verifier</div>
+
+      <div class="card card-verified" id="card-v">
+        <div class="card-top">
+          <div class="claim-title">Stripe Enterprise: SOC2 Type II + SAML SSO</div>
+          <div class="status-pass">Verbatim pass, Drex noul 0.98</div>
+        </div>
+        <div class="snippet">
+          "We build programmable financial infrastructure, rethinking from first principles how financial services should work."
+        </div>
+        <div class="meter-wrap">
+          <div class="meter-fill" id="meter-v"></div>
+        </div>
+      </div>
+
+      <div class="card card-hallucination" id="card-h">
+        <div class="card-top">
+          <div class="claim-title">Injected lie: "Raised $150M Series C from Sequoia"</div>
+          <div class="status-fail">Drex noul 0.04 &lt; 0.80</div>
+        </div>
+        <div class="snippet">
+          Source URL not scraped or claim unsupported by verbatim snippet
+        </div>
+        <div class="kill-strike" id="kill-strike"></div>
+      </div>
+
+      <div class="kill-banner" id="kill-banner">
+        Auto-stripped before Slack, 100% adversarial catch rate
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#c-hdr", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.22 }, 0.05);
+      tl.fromTo("#card-v", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, 0.48);
+      tl.fromTo("#meter-v", { scaleX: 0 }, { scaleX: 0.98, duration: 0.45, ease: "power2.out" }, 0.60);
+      tl.fromTo("#card-h", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.25, ease: "power3.out" }, 1.88);
+      tl.fromTo("#kill-strike", { scaleX: 0 }, { scaleX: 1, duration: 0.18, ease: "power4.out" }, 2.98);
+      tl.to("#card-h", { opacity: 0.55, duration: 0.20 }, 3.08);
+      tl.fromTo("#kill-banner", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(1.6)" }, 3.05);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-3-citation-sniper"] = tl;
+    })();
+  </script>
+</template>

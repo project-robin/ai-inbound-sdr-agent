@@ -1,0 +1,21 @@
+flowchart TD
+    A["Inbound Demo / HubSpot Form Webhook<br/>POST /api/v1/webhooks/inbound"] --> B["Idempotency Check<br/>(60m SHA-256 Window)"]
+    B --> C{"Edge-Case Guardrails<br/>Pre-LLM"}
+    C -->|Competitor Domain| D["Block & Log<br/>No LLM Spend"]
+    C -->|Existing Customer L2A| E["Route to CSM<br/>Suppress Sales Draft"]
+    C -->|"@gmail.com / .edu"| F{"Nace.AI Drex System-1<br/>High-Intent Override?"}
+    F -->|"noul < 0.80"| G["Disqualify Personal"]
+    F -->|"noul >= 0.80"| H["Flag Override & Continue"]
+    C -->|Valid Corporate Domain| I["Resilient Scraper Waterfall<br/>(<8s Timeout Budget)<br/>Firecrawl -> Jina -> httpx/BS4"]
+    H --> I
+    I --> J["Nace.AI Drex System-1<br/>Calibrated ICP Tiering & Signals"]
+    J --> K["Gemini 3.5 Flash-Lite<br/>Strict Pydantic Cited Draft"]
+    K --> L["2-Layer Citation Verifier<br/>L1: Verbatim Substring + URL<br/>L2: Drex Entailment (noul >= 0.80)"]
+    L -->|Unverified Claims| M["Strip Claim & Trigger Safe Fallback"]
+    L -->|Verified| N["CRM L2A & AE Round-Robin<br/>(HubSpot / Salesforce / Sandbox)"]
+    M --> N
+    N --> O["Slack Block Kit HITL<br/>(Socket Mode + HTTP Webhook)"]
+    O --> P{"Human-in-the-Loop Action"}
+    P -->|Approve & Send| Q["Resend Email API<br/>(EMAIL_SANDBOX_OVERRIDE) + CRM Note"]
+    P -->|Edit Draft| R["Update Draft & Re-queue"]
+    P -->|Route to AE / Disqualify| S["Update Status in Postgres"]

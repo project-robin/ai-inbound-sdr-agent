@@ -1,0 +1,77 @@
+<template id="scene-4-edge-cases">
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f8fa;
+      color: #111318;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+    }
+    .top-bar {
+      position: absolute;
+      top: 42px;
+      left: 112px;
+      right: 112px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .bar-title {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #111318;
+    }
+    .bar-stat {
+      font-size: 28px;
+      font-weight: 700;
+      color: #047857;
+    }
+    .bottom-strip {
+      position: absolute;
+      bottom: 28px;
+      left: 112px;
+      right: 112px;
+      display: flex;
+      gap: 18px;
+    }
+    .ec-pill {
+      flex: 1;
+      padding: 12px 18px;
+      border-radius: 8px;
+      border: 1px solid #d4d8e2;
+      background: #ffffff;
+      font-size: 26px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .c-rose { color: #be123c; }
+    .c-blue { color: #1d4ed8; }
+    .c-amber { color: #b45309; }
+  </style>
+
+  <div id="root" data-composition-id="scene-4-edge-cases" data-width="1920" data-height="1080">
+    <div class="top-bar" id="s4-top">
+      <div class="bar-title">Edge-case guardrails in real time</div>
+      <div class="bar-stat">100% eval accuracy</div>
+    </div>
+    <div class="bottom-strip">
+      <div class="ec-pill c-rose" id="s4-p1">netlify.com blocked (2.1 ms)</div>
+      <div class="ec-pill c-blue" id="s4-p2">linear.app routed to CSM (1.6 ms)</div>
+      <div class="ec-pill c-amber" id="s4-p3">gmail CTO high-intent override</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s4-top", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.20 }, 0.02);
+      tl.fromTo("#s4-p1", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.20 }, 0.15);
+      tl.fromTo("#s4-p2", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.20 }, 1.15);
+      tl.fromTo("#s4-p3", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.20 }, 2.25);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["scene-4-edge-cases"] = tl;
+    })();
+  </script>
+</template>
