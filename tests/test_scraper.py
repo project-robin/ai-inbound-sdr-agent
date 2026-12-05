@@ -6,8 +6,8 @@ import httpx
 import pytest
 import respx
 
-from sdr_agent.config import Settings
-from sdr_agent.services.scraper import ScraperWaterfall
+from bouncer.config import Settings
+from bouncer.services.scraper import ScraperWaterfall
 
 
 @pytest.mark.asyncio

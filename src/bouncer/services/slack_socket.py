@@ -9,10 +9,10 @@ from typing import Any
 from slack_bolt.adapter.socket_mode.async_handler import AsyncSocketModeHandler
 from slack_bolt.async_app import AsyncApp
 
-from sdr_agent.config import Settings
-from sdr_agent.db import Database
-from sdr_agent.models import HITLActionRequest
-from sdr_agent.services.slack_service import SlackService
+from bouncer.config import Settings
+from bouncer.db import Database
+from bouncer.models import HITLActionRequest
+from bouncer.services.slack_service import SlackService
 
 logger = logging.getLogger(__name__)
 

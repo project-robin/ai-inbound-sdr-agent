@@ -1,1 +1,1 @@
-"""Evaluation harness for ai-inbound-sdr-agent."""
+"""Evaluation harness for bouncer."""

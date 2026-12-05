@@ -8,8 +8,8 @@ from typing import Any
 
 from google import genai
 
-from sdr_agent.config import ICPProfile, Settings, get_settings, load_icp_profile
-from sdr_agent.models import (
+from bouncer.config import ICPProfile, Settings, get_settings, load_icp_profile
+from bouncer.models import (
     BriefBullet,
     DraftOutput,
     EmailParagraph,

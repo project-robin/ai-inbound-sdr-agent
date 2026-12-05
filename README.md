@@ -1,4 +1,4 @@
-# `ai-inbound-sdr-agent` — Autonomous Inbound Lead Qualifier & Slack Router
+# Bouncer — Autonomous Inbound Lead Qualifier & Slack Router
 
 This application qualifies inbound demo leads in less than 12 seconds. It replaces manual web research, removes unverified AI claims with a 2-layer citation check, updates the CRM, and sends an approval card to Slack.
 
@@ -12,15 +12,15 @@ Click the poster image to watch the 24.5-second product demo ([assets/demo.mp4](
 
 ### Live Trace Workspace
 
-![Inbound SDR Trace Workspace](assets/ui-workspace.png)
+![Bouncer Trace Workspace](assets/ui-workspace.png)
 
 ---
 
-## Comparison: `ai-inbound-sdr-agent` vs. Other Inbound SDR Tools
+## Comparison: Bouncer vs. Other Inbound SDR Tools
 
 No single tool fits every team. This table shows where this project is stronger and where other tools are better.
 
-| Area | **This Project (`ai-inbound-sdr-agent`)** | **Manual SDR Team** | **No-Code Flows (Zapier / Make / n8n)** | **Commercial AI SDR Platforms** | **Rule-Based Routers (Chili Piper / LeanData)** |
+| Area | **This Project (Bouncer)** | **Manual SDR Team** | **No-Code Flows (Zapier / Make / n8n)** | **Commercial AI SDR Platforms** | **Rule-Based Routers (Chili Piper / LeanData)** |
 |---|---|---|---|---|---|
 | **Speed-to-Lead** | **5.04s median** (9.67s live end-to-end) | 15 minutes to 4 hours | 20 to 60 seconds | 30 to 120 seconds | **< 2 seconds** (faster; no research) |
 | **Hallucination Check** | **2-layer check:** exact URL + quote check, then entailment check | Human review | None (single prompt) | Minimal or vendor-hidden | N/A (no AI draft) |
@@ -122,7 +122,7 @@ flowchart TD
 5. **Start the API and Web UI:**
    ```bash
    # Terminal 1: FastAPI backend
-   uv run uvicorn sdr_agent.api.main:app --host 127.0.0.1 --port 8000
+   uv run uvicorn bouncer.api.main:app --host 127.0.0.1 --port 8000
 
    # Terminal 2: Next.js trace workspace
    cd frontend && npm install && npm run dev
@@ -137,8 +137,8 @@ flowchart TD
 |---|---|
 | `assets/` | Product demo video (`demo.mp4`), poster (`demo-poster.jpg`), and UI screenshot (`ui-workspace.png`) |
 | `config/icp_profile.yaml` | Configurable ICP rules, competitor blocklist, seed customers, and AE roster |
-| `src/sdr_agent/pipeline/` | Pre-AI guardrails (`guardrails.py`) and end-to-end orchestrator (`orchestrator.py`) |
-| `src/sdr_agent/services/` | Scraper waterfall, calibrated classifier client, structured drafter, 2-layer citation verifier, CRM, Slack, and email |
+| `src/bouncer/pipeline/` | Pre-AI guardrails (`guardrails.py`) and end-to-end orchestrator (`orchestrator.py`) |
+| `src/bouncer/services/` | Scraper waterfall, calibrated classifier client, structured drafter, 2-layer citation verifier, CRM, Slack, and email |
 | `frontend/` | Minimalist light Next.js App Router demo form and live trace workspace |
 | `evals/` | 30-lead labeled benchmark (`golden_leads.json`), runner (`run_evals.py`), and saved reports |
 | `sql/` | PostgreSQL schema (`001_schema.sql`) and funnel/hallucination/unit-economics views (`002_analytics_views.sql`) |

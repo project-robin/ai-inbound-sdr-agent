@@ -24,8 +24,8 @@ from sqlalchemy import (
 )
 from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession, async_sessionmaker, create_async_engine
 
-from sdr_agent.config import AERosterEntry
-from sdr_agent.models import PipelineRunTrace
+from bouncer.config import AERosterEntry
+from bouncer.models import PipelineRunTrace
 
 metadata = MetaData()
 

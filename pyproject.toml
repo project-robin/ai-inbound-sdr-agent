@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ai-inbound-sdr-agent"
+name = "bouncer"
 version = "0.1.0"
 description = "Vercel-style Autonomous Inbound Lead Qualifier, Citation Verifier & Slack HITL Router"
 requires-python = ">=3.12,<3.14"

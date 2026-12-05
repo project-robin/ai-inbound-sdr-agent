@@ -10,17 +10,17 @@ from typing import Any
 from fastapi import Depends, FastAPI, Header, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 
-from sdr_agent.config import Settings, get_settings, load_icp_profile
-from sdr_agent.db import Database
-from sdr_agent.models import (
+from bouncer.config import Settings, get_settings, load_icp_profile
+from bouncer.db import Database
+from bouncer.models import (
     HITLActionRequest,
     HITLActionResponse,
     InboundLeadRequest,
     PipelineRunTrace,
 )
-from sdr_agent.pipeline.orchestrator import InboundSDROrchestrator
-from sdr_agent.services.slack_service import SlackService, verify_slack_signature
-from sdr_agent.services.slack_socket import SlackSocketWorker
+from bouncer.pipeline.orchestrator import InboundSDROrchestrator
+from bouncer.services.slack_service import SlackService, verify_slack_signature
+from bouncer.services.slack_socket import SlackSocketWorker
 
 SCENARIO_PRESETS = [
     {
@@ -139,7 +139,7 @@ def create_app(
                 await db.close()
 
     app = FastAPI(
-        title="AI Inbound SDR Agent",
+        title="Bouncer",
         version="0.1.0",
         lifespan=lifespan,
     )

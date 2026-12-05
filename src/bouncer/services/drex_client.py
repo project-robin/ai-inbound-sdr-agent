@@ -10,7 +10,7 @@ from typing import Any
 import httpx
 from pydantic import BaseModel, Field
 
-from sdr_agent.config import Settings, get_settings
+from bouncer.config import Settings, get_settings
 
 logger = logging.getLogger(__name__)
 

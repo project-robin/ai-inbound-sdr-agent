@@ -5,9 +5,9 @@ from __future__ import annotations
 import pytest
 from fastapi.testclient import TestClient
 
-from sdr_agent.api.main import create_app
-from sdr_agent.config import Settings
-from sdr_agent.db import Database
+from bouncer.api.main import create_app
+from bouncer.config import Settings
+from bouncer.db import Database
 
 
 def test_api_end_to_end_flow():

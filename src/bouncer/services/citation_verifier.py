@@ -5,8 +5,8 @@ from __future__ import annotations
 import re
 from urllib.parse import urlparse
 
-from sdr_agent.config import ICPProfile, Settings, get_settings, load_icp_profile
-from sdr_agent.models import (
+from bouncer.config import ICPProfile, Settings, get_settings, load_icp_profile
+from bouncer.models import (
     CitedClaim,
     ClaimVerificationRecord,
     DraftOutput,
@@ -14,7 +14,7 @@ from sdr_agent.models import (
     VerificationResult,
     WebResearchBundle,
 )
-from sdr_agent.services.drex_client import DrexClient, entailment_questions
+from bouncer.services.drex_client import DrexClient, entailment_questions
 
 
 def normalize_url(url: str) -> str:

@@ -1,4 +1,4 @@
--- 001_schema.sql: PostgreSQL schema for ai-inbound-sdr-agent
+-- 001_schema.sql: PostgreSQL schema for bouncer
 
 CREATE TABLE IF NOT EXISTS leads (
     lead_id TEXT PRIMARY KEY,

@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from sdr_agent.config import Settings, get_settings, load_icp_profile
-from sdr_agent.models import (
+from bouncer.config import Settings, get_settings, load_icp_profile
+from bouncer.models import (
     BriefBullet,
     CitedClaim,
     DraftOutput,
@@ -14,7 +14,7 @@ from sdr_agent.models import (
     ScrapedPage,
     WebResearchBundle,
 )
-from sdr_agent.services.citation_verifier import CitationVerifier
+from bouncer.services.citation_verifier import CitationVerifier
 
 
 def _sample_research() -> WebResearchBundle:

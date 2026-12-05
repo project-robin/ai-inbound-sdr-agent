@@ -3,53 +3,6 @@ revision = 5
 requires-python = ">=3.12, <3.14"
 
 [[package]]
-name = "ai-inbound-sdr-agent"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "aiohttp" },
-    { name = "aiosqlite" },
-    { name = "asyncpg" },
-    { name = "beautifulsoup4" },
-    { name = "fastapi" },
-    { name = "google-genai" },
-    { name = "httpx" },
-    { name = "pydantic" },
-    { name = "pydantic-settings" },
-    { name = "pytest" },
-    { name = "pytest-asyncio" },
-    { name = "python-dotenv" },
-    { name = "pyyaml" },
-    { name = "respx" },
-    { name = "slack-bolt" },
-    { name = "slack-sdk" },
-    { name = "sqlalchemy", extra = ["asyncio"] },
-    { name = "uvicorn", extra = ["standard"] },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "aiohttp", specifier = ">=3.10,<4.0" },
-    { name = "aiosqlite", specifier = ">=0.20,<1.0" },
-    { name = "asyncpg", specifier = ">=0.30,<1.0" },
-    { name = "beautifulsoup4", specifier = ">=4.12,<5.0" },
-    { name = "fastapi", specifier = ">=0.115,<1.0" },
-    { name = "google-genai", specifier = ">=3.5.0" },
-    { name = "httpx", specifier = ">=0.27,<1.0" },
-    { name = "pydantic", specifier = ">=2.9,<3.0" },
-    { name = "pydantic-settings", specifier = ">=2.6,<3.0" },
-    { name = "pytest", specifier = ">=8.3,<10.0" },
-    { name = "pytest-asyncio", specifier = ">=0.24,<2.0" },
-    { name = "python-dotenv", specifier = ">=1.0,<2.0" },
-    { name = "pyyaml", specifier = ">=6.0,<7.0" },
-    { name = "respx", specifier = ">=0.22,<1.0" },
-    { name = "slack-bolt", specifier = ">=1.21,<2.0" },
-    { name = "slack-sdk", specifier = ">=3.33,<4.0" },
-    { name = "sqlalchemy", extras = ["asyncio"], specifier = ">=2.0,<3.0" },
-    { name = "uvicorn", extras = ["standard"], specifier = ">=0.32,<1.0" },
-]
-
-[[package]]
 name = "aiohappyeyeballs"
 version = "2.7.1"
 source = { registry = "https://pypi.org/simple" }
@@ -217,6 +170,53 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/43/65/318323f98dbee45d42dff61d8f047181bc6f2268a9068cfad035a46be5af/beautifulsoup4-4.15.0.tar.gz", hash = "sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7", size = 632571, upload-time = "2026-06-07T16:44:20.453Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl", hash = "sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9", size = 109924, upload-time = "2026-06-07T16:44:21.566Z" },
+]
+
+[[package]]
+name = "bouncer"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "aiohttp" },
+    { name = "aiosqlite" },
+    { name = "asyncpg" },
+    { name = "beautifulsoup4" },
+    { name = "fastapi" },
+    { name = "google-genai" },
+    { name = "httpx" },
+    { name = "pydantic" },
+    { name = "pydantic-settings" },
+    { name = "pytest" },
+    { name = "pytest-asyncio" },
+    { name = "python-dotenv" },
+    { name = "pyyaml" },
+    { name = "respx" },
+    { name = "slack-bolt" },
+    { name = "slack-sdk" },
+    { name = "sqlalchemy", extra = ["asyncio"] },
+    { name = "uvicorn", extra = ["standard"] },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "aiohttp", specifier = ">=3.10,<4.0" },
+    { name = "aiosqlite", specifier = ">=0.20,<1.0" },
+    { name = "asyncpg", specifier = ">=0.30,<1.0" },
+    { name = "beautifulsoup4", specifier = ">=4.12,<5.0" },
+    { name = "fastapi", specifier = ">=0.115,<1.0" },
+    { name = "google-genai", specifier = ">=3.5.0" },
+    { name = "httpx", specifier = ">=0.27,<1.0" },
+    { name = "pydantic", specifier = ">=2.9,<3.0" },
+    { name = "pydantic-settings", specifier = ">=2.6,<3.0" },
+    { name = "pytest", specifier = ">=8.3,<10.0" },
+    { name = "pytest-asyncio", specifier = ">=0.24,<2.0" },
+    { name = "python-dotenv", specifier = ">=1.0,<2.0" },
+    { name = "pyyaml", specifier = ">=6.0,<7.0" },
+    { name = "respx", specifier = ">=0.22,<1.0" },
+    { name = "slack-bolt", specifier = ">=1.21,<2.0" },
+    { name = "slack-sdk", specifier = ">=3.33,<4.0" },
+    { name = "sqlalchemy", extras = ["asyncio"], specifier = ">=2.0,<3.0" },
+    { name = "uvicorn", extras = ["standard"], specifier = ">=0.32,<1.0" },
 ]
 
 [[package]]

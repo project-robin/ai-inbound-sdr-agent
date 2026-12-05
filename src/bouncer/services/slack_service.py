@@ -11,16 +11,16 @@ from typing import Any
 
 from slack_sdk.web.async_client import AsyncWebClient
 
-from sdr_agent.config import Settings, get_settings
-from sdr_agent.db import Database
-from sdr_agent.models import (
+from bouncer.config import Settings, get_settings
+from bouncer.db import Database
+from bouncer.models import (
     HITLActionRequest,
     HITLActionResponse,
     PipelineRunTrace,
     SlackDispatchResult,
 )
-from sdr_agent.services.crm_adapter import get_crm_adapter
-from sdr_agent.services.email_service import EmailService
+from bouncer.services.crm_adapter import get_crm_adapter
+from bouncer.services.email_service import EmailService
 
 logger = logging.getLogger(__name__)
 
@@ -207,7 +207,7 @@ class SlackService:
             try:
                 resp = await client.chat_postMessage(
                     channel=channel,
-                    text=f"Inbound SDR Lead: {trace.company_domain}",
+                    text=f"Bouncer lead: {trace.company_domain}",
                     blocks=blocks,
                 )
                 return SlackDispatchResult(

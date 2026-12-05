@@ -9,7 +9,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "EdgeScale Inbound SDR | Autonomous Lead Qualifier",
+  title: "Bouncer | Inbound Lead Qualifier",
   description:
     "Autonomous inbound lead qualification, two-layer citation verification, CRM routing, and Slack human-in-the-loop approval.",
 };

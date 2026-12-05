@@ -7,9 +7,9 @@ from typing import Any, Protocol
 
 import httpx
 
-from sdr_agent.config import AERosterEntry, ICPProfile, Settings, get_settings, load_icp_profile
-from sdr_agent.db import Database
-from sdr_agent.models import CRMSyncResult, InboundLeadRequest
+from bouncer.config import AERosterEntry, ICPProfile, Settings, get_settings, load_icp_profile
+from bouncer.db import Database
+from bouncer.models import CRMSyncResult, InboundLeadRequest
 
 
 class CRMAdapter(Protocol):
@@ -363,7 +363,7 @@ class HubSpotCRMAdapter:
                     headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
                     json={
                         "properties": {
-                            "hs_note_body": f"[AI Inbound SDR — Approved by {actor}]\nSubject: {subject}\n\n{body}"
+                            "hs_note_body": f"[Bouncer — Approved by {actor}]\nSubject: {subject}\n\n{body}"
                         }
                     },
                 )

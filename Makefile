@@ -7,7 +7,7 @@ down:
 	docker compose down
 
 api:
-	uv run uvicorn sdr_agent.api.main:app --host 127.0.0.1 --port 8000 --reload
+	uv run uvicorn bouncer.api.main:app --host 127.0.0.1 --port 8000 --reload
 
 frontend:
 	cd frontend && npm run dev

@@ -6,10 +6,10 @@ import hashlib
 from dataclasses import dataclass
 from typing import Any
 
-from sdr_agent.config import ICPProfile, Settings
-from sdr_agent.models import InboundLeadRequest, RouteDecision
-from sdr_agent.services.crm_adapter import CRMAdapter
-from sdr_agent.services.drex_client import DrexClient, personal_email_intent_questions
+from bouncer.config import ICPProfile, Settings
+from bouncer.models import InboundLeadRequest, RouteDecision
+from bouncer.services.crm_adapter import CRMAdapter
+from bouncer.services.drex_client import DrexClient, personal_email_intent_questions
 
 
 def extract_email_domain(email: str) -> str:

@@ -229,10 +229,10 @@ export default function HomePage() {
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 py-4">
           <div className="flex items-center gap-3">
             <span className="flex h-8 w-8 items-center justify-center rounded-md bg-[#1d4ed8] text-[15px] font-bold text-white">
-              ES
+              B
             </span>
             <span className="text-[18px] font-bold tracking-tight text-[#111318]">
-              EdgeScale Inbound SDR
+              Bouncer
             </span>
           </div>
 

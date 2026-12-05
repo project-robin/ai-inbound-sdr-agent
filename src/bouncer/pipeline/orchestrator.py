@@ -5,9 +5,9 @@ from __future__ import annotations
 import time
 import uuid
 
-from sdr_agent.config import ICPProfile, Settings, get_settings, load_icp_profile
-from sdr_agent.db import Database
-from sdr_agent.models import (
+from bouncer.config import ICPProfile, Settings, get_settings, load_icp_profile
+from bouncer.db import Database
+from bouncer.models import (
     CRMSyncResult,
     DrexQualificationScores,
     ICPTier,
@@ -17,13 +17,13 @@ from sdr_agent.models import (
     TraceStep,
     WebResearchBundle,
 )
-from sdr_agent.pipeline.guardrails import compute_idempotency_key, evaluate_guardrails
-from sdr_agent.services.citation_verifier import CitationVerifier
-from sdr_agent.services.crm_adapter import get_crm_adapter, select_owner_round_robin
-from sdr_agent.services.drex_client import DrexClient, icp_qualification_questions
-from sdr_agent.services.gemini_drafter import GeminiDrafter
-from sdr_agent.services.scraper import ScraperWaterfall
-from sdr_agent.services.slack_service import SlackService
+from bouncer.pipeline.guardrails import compute_idempotency_key, evaluate_guardrails
+from bouncer.services.citation_verifier import CitationVerifier
+from bouncer.services.crm_adapter import get_crm_adapter, select_owner_round_robin
+from bouncer.services.drex_client import DrexClient, icp_qualification_questions
+from bouncer.services.gemini_drafter import GeminiDrafter
+from bouncer.services.scraper import ScraperWaterfall
+from bouncer.services.slack_service import SlackService
 
 # Conservative blended token cost estimates for telemetry
 DREX_COST_PER_1M_IN = 0.25

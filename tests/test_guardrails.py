@@ -4,13 +4,13 @@ from __future__ import annotations
 
 import pytest
 
-from sdr_agent.config import Settings, load_icp_profile
-from sdr_agent.db import Database
-from sdr_agent.models import InboundLeadRequest
-from sdr_agent.pipeline.guardrails import evaluate_guardrails
-from sdr_agent.pipeline.orchestrator import InboundSDROrchestrator
-from sdr_agent.services.crm_adapter import LocalSandboxCRMAdapter
-from sdr_agent.services.drex_client import DrexClient
+from bouncer.config import Settings, load_icp_profile
+from bouncer.db import Database
+from bouncer.models import InboundLeadRequest
+from bouncer.pipeline.guardrails import evaluate_guardrails
+from bouncer.pipeline.orchestrator import InboundSDROrchestrator
+from bouncer.services.crm_adapter import LocalSandboxCRMAdapter
+from bouncer.services.drex_client import DrexClient
 
 
 @pytest.mark.asyncio
@@ -67,7 +67,7 @@ async def test_disposable_email_disqualified_as_spam():
 
 @pytest.mark.asyncio
 async def test_gmail_student_vs_cto_override_live_drex():
-    from sdr_agent.config import get_settings
+    from bouncer.config import get_settings
 
     settings = get_settings()
     if not settings.nace_api_key:

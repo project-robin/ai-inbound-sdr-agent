@@ -10,8 +10,8 @@ from typing import Any
 import httpx
 from bs4 import BeautifulSoup
 
-from sdr_agent.config import Settings, get_settings
-from sdr_agent.models import ScrapedPage, WebResearchBundle
+from bouncer.config import Settings, get_settings
+from bouncer.models import ScrapedPage, WebResearchBundle
 
 TARGET_PATHS = ("", "/pricing", "/careers", "/about")
 MAX_PAGE_CHARS = 10_000
@@ -70,7 +70,7 @@ class ScraperWaterfall:
         try:
             resp = await client.get(
                 f"https://r.jina.ai/{url}",
-                headers={"Accept": "text/plain", "User-Agent": "ai-inbound-sdr-agent/1.0"},
+                headers={"Accept": "text/plain", "User-Agent": "bouncer/1.0"},
                 timeout=5.0,
                 follow_redirects=True,
             )
@@ -87,7 +87,7 @@ class ScraperWaterfall:
         try:
             resp = await client.get(
                 url,
-                headers={"User-Agent": "Mozilla/5.0 (compatible; EdgeScaleSDRBot/1.0)"},
+                headers={"User-Agent": "Mozilla/5.0 (compatible; BouncerBot/1.0)"},
                 timeout=4.5,
                 follow_redirects=True,
             )

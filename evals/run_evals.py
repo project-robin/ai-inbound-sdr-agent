@@ -1,4 +1,4 @@
-"""Dual-mode 30-lead evaluation harness (replay & live) for ai-inbound-sdr-agent."""
+"""Dual-mode 30-lead evaluation harness (replay & live) for bouncer."""
 
 from __future__ import annotations
 
@@ -11,10 +11,10 @@ import time
 from pathlib import Path
 from typing import Any
 
-from sdr_agent.config import get_settings, load_icp_profile
-from sdr_agent.db import Database
-from sdr_agent.models import InboundLeadRequest
-from sdr_agent.pipeline.orchestrator import InboundSDROrchestrator
+from bouncer.config import get_settings, load_icp_profile
+from bouncer.db import Database
+from bouncer.models import InboundLeadRequest
+from bouncer.pipeline.orchestrator import InboundSDROrchestrator
 
 
 def _is_ae_route(route: str) -> bool:

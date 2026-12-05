@@ -10,12 +10,12 @@ import httpx
 import pytest
 import respx
 
-from sdr_agent.config import AERosterEntry, Settings, load_icp_profile
-from sdr_agent.db import Database
-from sdr_agent.models import InboundLeadRequest
-from sdr_agent.services.crm_adapter import HubSpotCRMAdapter
-from sdr_agent.services.email_service import EmailService
-from sdr_agent.services.slack_service import verify_slack_signature
+from bouncer.config import AERosterEntry, Settings, load_icp_profile
+from bouncer.db import Database
+from bouncer.models import InboundLeadRequest
+from bouncer.services.crm_adapter import HubSpotCRMAdapter
+from bouncer.services.email_service import EmailService
+from bouncer.services.slack_service import verify_slack_signature
 
 
 @pytest.mark.asyncio

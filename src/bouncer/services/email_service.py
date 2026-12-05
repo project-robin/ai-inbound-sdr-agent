@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import httpx
 
-from sdr_agent.config import Settings, get_settings
-from sdr_agent.db import Database
+from bouncer.config import Settings, get_settings
+from bouncer.db import Database
 
 
 class EmailService:
